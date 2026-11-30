@@ -14,7 +14,7 @@
       "cash_other_pct": 12.49,
       "stock_pct": 87.51
      },
-     "net_active_twd": 12752677.0,
+     "net_active_twd": 12789874.0,
      "top_buys": [
       {
        "name": "台積電",
@@ -1164,7 +1164,7 @@
       "cash_other_pct": 12.49,
       "stock_pct": 87.51
      },
-     "net_active_twd": 444604253.0,
+     "net_active_twd": 444641450.0,
      "top_buys": [
       {
        "name": "台光電子",
@@ -1176,15 +1176,15 @@
       },
       {
        "name": "Intel Corp",
-       "twd": 115122682.0
+       "twd": 115125095.0
       },
       {
        "name": "Hua Hong Semiconductor Ltd",
-       "twd": 106595232.0
+       "twd": 106595091.0
       },
       {
        "name": "Marvell Technology Inc",
-       "twd": 82699331.0
+       "twd": 82704601.0
       }
      ],
      "top_sells": [
