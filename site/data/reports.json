@@ -1,6 +1,125 @@
 {
  "week": [
   {
+   "period": "2026-W49",
+   "etfs": {
+    "00412A": {
+     "start": {
+      "date": "2026-11-30",
+      "cash_other_pct": 12.49,
+      "stock_pct": 87.51
+     },
+     "end": {
+      "date": "2026-11-30",
+      "cash_other_pct": 12.49,
+      "stock_pct": 87.51
+     },
+     "net_active_twd": 12752677.0,
+     "top_buys": [
+      {
+       "name": "台積電",
+       "twd": 1349404.0
+      },
+      {
+       "name": "Advantest Corp",
+       "twd": 647619.0
+      },
+      {
+       "name": "奇鋐",
+       "twd": 499231.0
+      },
+      {
+       "name": "創意電子",
+       "twd": 490996.0
+      },
+      {
+       "name": "聯發科",
+       "twd": 448424.0
+      }
+     ],
+     "top_sells": [],
+     "new": [],
+     "exit": [],
+     "cash_other_change_pp": 0.0
+    },
+    "00981A": {
+     "start": {
+      "date": "2026-11-30",
+      "cash_other_pct": 12.0931,
+      "stock_pct": 87.9069
+     },
+     "end": {
+      "date": "2026-11-30",
+      "cash_other_pct": 12.0931,
+      "stock_pct": 87.9069
+     },
+     "net_active_twd": 7891096672.0,
+     "top_buys": [
+      {
+       "name": "聯發科",
+       "twd": 2117299611.0
+      },
+      {
+       "name": "日月光投控",
+       "twd": 1521686524.0
+      },
+      {
+       "name": "奇鋐",
+       "twd": 865213704.0
+      },
+      {
+       "name": "台積電",
+       "twd": 589720976.0
+      },
+      {
+       "name": "台光電",
+       "twd": 544703040.0
+      }
+     ],
+     "top_sells": [
+      {
+       "name": "南電",
+       "twd": -351913762.0
+      },
+      {
+       "name": "新日興",
+       "twd": -84604.0
+      }
+     ],
+     "new": [
+      "穩懋"
+     ],
+     "exit": [
+      "新日興"
+     ],
+     "cash_other_change_pp": 0.0
+    },
+    "00997A": {
+     "start": {
+      "date": "2026-11-30",
+      "cash_other_pct": 10.2796,
+      "stock_pct": 89.7204
+     },
+     "end": {
+      "date": "2026-11-30",
+      "cash_other_pct": 10.2796,
+      "stock_pct": 89.7204
+     },
+     "net_active_twd": 0.0,
+     "top_buys": [],
+     "top_sells": [],
+     "new": [],
+     "exit": [],
+     "cash_other_change_pp": 0.0
+    }
+   },
+   "summary": [
+    "00412A：主動淨買 0.13 億，現金及其他 12.49%（+0.00 個百分點）；加碼最多：台積電、Advantest Corp、奇鋐",
+    "00981A：主動淨買 78.91 億，現金及其他 12.09%（+0.00 個百分點）；加碼最多：聯發科、日月光投控、奇鋐；減碼最多：南電、新日興；新增：穩懋；剔除：新日興",
+    "00997A：主動淨買 0.00 億，現金及其他 10.28%（+0.00 個百分點）"
+   ]
+  },
+  {
    "period": "2026-W48",
    "etfs": {
     "00412A": {
@@ -14,27 +133,27 @@
       "cash_other_pct": 12.87,
       "stock_pct": 87.13
      },
-     "net_active_twd": 477001698.0,
+     "net_active_twd": 477312697.0,
      "top_buys": [
       {
        "name": "NVIDIA Corp",
-       "twd": 110385203.0
+       "twd": 110390333.0
       },
       {
        "name": "Hua Hong Semiconductor Ltd",
-       "twd": 106340163.0
+       "twd": 106336778.0
       },
       {
        "name": "Marvell Technology Inc",
-       "twd": 82478159.0
+       "twd": 82519991.0
       },
       {
        "name": "Advantest Corp",
-       "twd": 80072954.0
+       "twd": 80095851.0
       },
       {
        "name": "Renesas Electronics Corp",
-       "twd": 71719794.0
+       "twd": 71725669.0
       }
      ],
      "top_sells": [
@@ -153,7 +272,7 @@
       "cash_other_pct": 10.623,
       "stock_pct": 89.377
      },
-     "net_active_twd": -270648442.0,
+     "net_active_twd": -270648439.0,
      "top_buys": [
       {
        "name": "晟碟公司（德拉瓦州）",
@@ -1041,31 +1160,31 @@
       "stock_pct": 83.66
      },
      "end": {
-      "date": "2026-11-27",
-      "cash_other_pct": 12.87,
-      "stock_pct": 87.13
+      "date": "2026-11-30",
+      "cash_other_pct": 12.49,
+      "stock_pct": 87.51
      },
-     "net_active_twd": 431540577.0,
+     "net_active_twd": 444604253.0,
      "top_buys": [
       {
        "name": "台光電子",
-       "twd": 121633864.0
+       "twd": 122030369.0
       },
       {
        "name": "南亞",
-       "twd": 118102911.0
+       "twd": 118461287.0
       },
       {
        "name": "Intel Corp",
-       "twd": 114816109.0
+       "twd": 115122682.0
       },
       {
        "name": "Hua Hong Semiconductor Ltd",
-       "twd": 106340163.0
+       "twd": 106595232.0
       },
       {
        "name": "Marvell Technology Inc",
-       "twd": 82478159.0
+       "twd": 82699331.0
       }
      ],
      "top_sells": [
@@ -1117,7 +1236,7 @@
       "聯電",
       "雙鴻科技"
      ],
-     "cash_other_change_pp": -3.47
+     "cash_other_change_pp": -3.85
     },
     "00981A": {
      "start": {
@@ -1126,53 +1245,53 @@
       "stock_pct": 94.3561
      },
      "end": {
-      "date": "2026-11-27",
-      "cash_other_pct": 15.5122,
-      "stock_pct": 84.4878
+      "date": "2026-11-30",
+      "cash_other_pct": 12.0931,
+      "stock_pct": 87.9069
      },
-     "net_active_twd": -26852103824.0,
+     "net_active_twd": -18961007152.0,
      "top_buys": [
       {
        "name": "台積電",
-       "twd": 5479254121.0
+       "twd": 6068975097.0
       },
       {
        "name": "日月光投控",
-       "twd": 2369688105.0
+       "twd": 3891374629.0
       },
       {
        "name": "貿聯-KY",
-       "twd": 1380803349.0
+       "twd": 1485639485.0
       },
       {
        "name": "緯創",
-       "twd": 973174203.0
+       "twd": 1003638529.0
       },
       {
        "name": "鴻海",
-       "twd": 939883419.0
+       "twd": 953380349.0
       }
      ],
      "top_sells": [
       {
        "name": "南電",
-       "twd": -5841856510.0
+       "twd": -6193770272.0
       },
       {
        "name": "台光電",
-       "twd": -4602946297.0
-      },
-      {
-       "name": "聯發科",
-       "twd": -4049993780.0
-      },
-      {
-       "name": "欣興",
-       "twd": -3678707197.0
+       "twd": -4058243257.0
       },
       {
        "name": "聯電",
-       "twd": -3576136876.0
+       "twd": -3505360001.0
+      },
+      {
+       "name": "欣興",
+       "twd": -3499399061.0
+      },
+      {
+       "name": "健策",
+       "twd": -2815274806.0
       }
      ],
      "new": [
@@ -1180,15 +1299,17 @@
       "中砂",
       "台玻",
       "智伸科",
+      "穩懋",
       "長榮航"
      ],
      "exit": [
       "勤誠",
       "南茂",
+      "新日興",
       "環球晶",
       "美律"
      ],
-     "cash_other_change_pp": 9.87
+     "cash_other_change_pp": 6.45
     },
     "00997A": {
      "start": {
@@ -1197,11 +1318,11 @@
       "stock_pct": 90.618
      },
      "end": {
-      "date": "2026-11-27",
-      "cash_other_pct": 10.623,
-      "stock_pct": 89.377
+      "date": "2026-11-30",
+      "cash_other_pct": 10.2796,
+      "stock_pct": 89.7204
      },
-     "net_active_twd": 55503536.0,
+     "net_active_twd": 55503539.0,
      "top_buys": [
       {
        "name": "ADVANCED MICRO DEVICES",
@@ -1268,13 +1389,13 @@
       "那提拉公司",
       "魯門特姆控股公司"
      ],
-     "cash_other_change_pp": 1.24
+     "cash_other_change_pp": 0.9
     }
    },
    "summary": [
-    "00412A：主動淨買 4.32 億，現金及其他 12.87%（-3.47 個百分點）；加碼最多：台光電子、南亞、Intel Corp；減碼最多：Shengyi Technology Co Ltd、Taiyo Yuden Co Ltd、Lattice Semiconductor Corp；新增：Fujikura Ltd、Hoya Corp、Hua Hong Semiconductor Ltd、Intel Corp、Marvell Technology Inc；剔除：Credo Technology Group Holding Ltd、Disco Corp、Lattice Semiconductor Corp、MaxLinear Inc、Mitsui Mining & Smelting Co Ltd",
-    "00981A：主動淨賣 268.52 億，現金及其他 15.51%（+9.87 個百分點）；加碼最多：台積電、日月光投控、貿聯-KY；減碼最多：南電、台光電、聯發科；新增：中信金、中砂、台玻、智伸科、長榮航；剔除：勤誠、南茂、環球晶、美律",
-    "00997A：主動淨買 0.56 億，現金及其他 10.62%（+1.24 個百分點）；加碼最多：ADVANCED MICRO DEVICES、艾伯維公司、晟碟公司（德拉瓦州）；減碼最多：魯門特姆控股公司、Dynatrace公司、Okta公司；新增：JFrog有限公司、SharkNinja公司、UNITY、艾伯維公司、芯源系統有限公司；剔除：Dynatrace公司、Okta公司、Snowflake公司、三星電機、台光電"
+    "00412A：主動淨買 4.45 億，現金及其他 12.49%（-3.85 個百分點）；加碼最多：台光電子、南亞、Intel Corp；減碼最多：Shengyi Technology Co Ltd、Taiyo Yuden Co Ltd、Lattice Semiconductor Corp；新增：Fujikura Ltd、Hoya Corp、Hua Hong Semiconductor Ltd、Intel Corp、Marvell Technology Inc；剔除：Credo Technology Group Holding Ltd、Disco Corp、Lattice Semiconductor Corp、MaxLinear Inc、Mitsui Mining & Smelting Co Ltd",
+    "00981A：主動淨賣 189.61 億，現金及其他 12.09%（+6.45 個百分點）；加碼最多：台積電、日月光投控、貿聯-KY；減碼最多：南電、台光電、聯電；新增：中信金、中砂、台玻、智伸科、穩懋；剔除：勤誠、南茂、新日興、環球晶、美律",
+    "00997A：主動淨買 0.56 億，現金及其他 10.28%（+0.90 個百分點）；加碼最多：ADVANCED MICRO DEVICES、艾伯維公司、晟碟公司（德拉瓦州）；減碼最多：魯門特姆控股公司、Dynatrace公司、Okta公司；新增：JFrog有限公司、SharkNinja公司、UNITY、艾伯維公司、芯源系統有限公司；剔除：Dynatrace公司、Okta公司、Snowflake公司、三星電機、台光電"
    ]
   },
   {
