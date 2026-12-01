@@ -1,0 +1,578 @@
+{
+ "etf": "00981A",
+ "name": "主動統一台股增長",
+ "issuer": "統一投信",
+ "source_url": "https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=49YTW",
+ "fetched_at": "2026-12-02T01:00:09+08:00",
+ "position_date": "2026-12-01",
+ "pcf_date": null,
+ "nav_date": "2026-12-01",
+ "nav_twd": 297323435795.0,
+ "units": 12645209000.0,
+ "nav_per_unit": 23.51,
+ "holdings": [
+  {
+   "key": "TW:2330",
+   "code_raw": "2330",
+   "name": "台積電",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 20216000.0,
+   "weight": 15.5,
+   "amount_twd": 46092480000.0
+  },
+  {
+   "key": "TW:2454",
+   "code_raw": "2454",
+   "name": "聯發科",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 6576000.0,
+   "weight": 9.2,
+   "amount_twd": 27356160000.0
+  },
+  {
+   "key": "TW:3017",
+   "code_raw": "3017",
+   "name": "奇鋐",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 7732000.0,
+   "weight": 7.54,
+   "amount_twd": 22422800000.0
+  },
+  {
+   "key": "TW:2383",
+   "code_raw": "2383",
+   "name": "台光電",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 4990000.0,
+   "weight": 6.96,
+   "amount_twd": 20708500000.0
+  },
+  {
+   "key": "TW:3037",
+   "code_raw": "3037",
+   "name": "欣興",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 19832000.0,
+   "weight": 5.21,
+   "amount_twd": 15488792000.0
+  },
+  {
+   "key": "TW:3711",
+   "code_raw": "3711",
+   "name": "日月光投控",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 25561000.0,
+   "weight": 4.91,
+   "amount_twd": 14595331000.0
+  },
+  {
+   "key": "TW:3653",
+   "code_raw": "3653",
+   "name": "健策",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 2629000.0,
+   "weight": 4.69,
+   "amount_twd": 13946845000.0
+  },
+  {
+   "key": "TW:6223",
+   "code_raw": "6223",
+   "name": "旺矽",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 2813000.0,
+   "weight": 4.49,
+   "amount_twd": 13361750000.0
+  },
+  {
+   "key": "TW:2345",
+   "code_raw": "2345",
+   "name": "智邦",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 8056000.0,
+   "weight": 4.47,
+   "amount_twd": 13292400000.0
+  },
+  {
+   "key": "TW:2308",
+   "code_raw": "2308",
+   "name": "台達電",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 8106000.0,
+   "weight": 3.18,
+   "amount_twd": 9443490000.0
+  },
+  {
+   "key": "TW:2368",
+   "code_raw": "2368",
+   "name": "金像電",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 9220000.0,
+   "weight": 3.07,
+   "amount_twd": 9118580000.0
+  },
+  {
+   "key": "TW:2327",
+   "code_raw": "2327",
+   "name": "國巨*",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 23519000.0,
+   "weight": 3.06,
+   "amount_twd": 9101853000.0
+  },
+  {
+   "key": "TW:3665",
+   "code_raw": "3665",
+   "name": "貿聯-KY",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 4539848.0,
+   "weight": 2.79,
+   "amount_twd": 8285222600.0
+  },
+  {
+   "key": "TW:3443",
+   "code_raw": "3443",
+   "name": "創意",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 1052000.0,
+   "weight": 2.18,
+   "amount_twd": 6469800000.0
+  },
+  {
+   "key": "TW:6274",
+   "code_raw": "6274",
+   "name": "台燿",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 7342000.0,
+   "weight": 2.03,
+   "amount_twd": 6035124000.0
+  },
+  {
+   "key": "TW:2303",
+   "code_raw": "2303",
+   "name": "聯電",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 60392000.0,
+   "weight": 1.93,
+   "amount_twd": 5725161600.0
+  },
+  {
+   "key": "TW:6669",
+   "code_raw": "6669",
+   "name": "緯穎",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 2877561.0,
+   "weight": 1.61,
+   "amount_twd": 4776751260.0
+  },
+  {
+   "key": "TW:6805",
+   "code_raw": "6805",
+   "name": "富世達",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 1877000.0,
+   "weight": 1.22,
+   "amount_twd": 3622610000.0
+  },
+  {
+   "key": "TW:3189",
+   "code_raw": "3189",
+   "name": "景碩",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 4811000.0,
+   "weight": 0.98,
+   "amount_twd": 2920277000.0
+  },
+  {
+   "key": "TW:3231",
+   "code_raw": "3231",
+   "name": "緯創",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 14258000.0,
+   "weight": 0.8,
+   "amount_twd": 2381086000.0
+  },
+  {
+   "key": "TW:8046",
+   "code_raw": "8046",
+   "name": "南電",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 2916000.0,
+   "weight": 0.78,
+   "amount_twd": 2309472000.0
+  },
+  {
+   "key": "TW:5274",
+   "code_raw": "5274",
+   "name": "信驊",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 206900.0,
+   "weight": 0.78,
+   "amount_twd": 2315211000.0
+  },
+  {
+   "key": "TW:2449",
+   "code_raw": "2449",
+   "name": "京元電子",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 7506450.0,
+   "weight": 0.5,
+   "amount_twd": 1501290000.0
+  },
+  {
+   "key": "TW:6510",
+   "code_raw": "6510",
+   "name": "精測",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 482000.0,
+   "weight": 0.46,
+   "amount_twd": 1380930000.0
+  },
+  {
+   "key": "TW:8996",
+   "code_raw": "8996",
+   "name": "高力",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 981000.0,
+   "weight": 0.37,
+   "amount_twd": 1088910000.0
+  },
+  {
+   "key": "TW:2317",
+   "code_raw": "2317",
+   "name": "鴻海",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 4637000.0,
+   "weight": 0.35,
+   "amount_twd": 1050280500.0
+  },
+  {
+   "key": "TW:3264",
+   "code_raw": "3264",
+   "name": "欣銓",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 5027000.0,
+   "weight": 0.3,
+   "amount_twd": 879725000.0
+  },
+  {
+   "key": "TW:6271",
+   "code_raw": "6271",
+   "name": "同欣電",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 3510000.0,
+   "weight": 0.26,
+   "amount_twd": 786240000.0
+  },
+  {
+   "key": "TW:2891",
+   "code_raw": "2891",
+   "name": "中信金",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 9355000.0,
+   "weight": 0.21,
+   "amount_twd": 633333500.0
+  },
+  {
+   "key": "TW:3533",
+   "code_raw": "3533",
+   "name": "嘉澤",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 372000.0,
+   "weight": 0.21,
+   "amount_twd": 611940000.0
+  },
+  {
+   "key": "TW:2618",
+   "code_raw": "2618",
+   "name": "長榮航",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 11951000.0,
+   "weight": 0.19,
+   "amount_twd": 572452900.0
+  },
+  {
+   "key": "TW:3105",
+   "code_raw": "3105",
+   "name": "穩懋",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 853000.0,
+   "weight": 0.15,
+   "amount_twd": 458061000.0
+  },
+  {
+   "key": "TW:6278",
+   "code_raw": "6278",
+   "name": "台表科",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 1651000.0,
+   "weight": 0.11,
+   "amount_twd": 333502000.0
+  },
+  {
+   "key": "TW:4979",
+   "code_raw": "4979",
+   "name": "華星光",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 957000.0,
+   "weight": 0.1,
+   "amount_twd": 311503500.0
+  },
+  {
+   "key": "TW:6191",
+   "code_raw": "6191",
+   "name": "精成科",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 3921000.0,
+   "weight": 0.1,
+   "amount_twd": 297996000.0
+  },
+  {
+   "key": "TW:1560",
+   "code_raw": "1560",
+   "name": "中砂",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 350000.0,
+   "weight": 0.09,
+   "amount_twd": 266000000.0
+  },
+  {
+   "key": "TW:6515",
+   "code_raw": "6515",
+   "name": "穎崴",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 69000.0,
+   "weight": 0.09,
+   "amount_twd": 274275000.0
+  },
+  {
+   "key": "TW:8358",
+   "code_raw": "8358",
+   "name": "金居",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 654000.0,
+   "weight": 0.07,
+   "amount_twd": 206337000.0
+  },
+  {
+   "key": "TW:2313",
+   "code_raw": "2313",
+   "name": "華通",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 501000.0,
+   "weight": 0.04,
+   "amount_twd": 111472500.0
+  },
+  {
+   "key": "TW:1590",
+   "code_raw": "1590",
+   "name": "亞德客-KY",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 78000.0,
+   "weight": 0.03,
+   "amount_twd": 79950000.0
+  },
+  {
+   "key": "TW:6187",
+   "code_raw": "6187",
+   "name": "萬潤",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 121000.0,
+   "weight": 0.03,
+   "amount_twd": 101398000.0
+  },
+  {
+   "key": "TW:2002",
+   "code_raw": "2002",
+   "name": "中鋼",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 5163000.0,
+   "weight": 0.03,
+   "amount_twd": 91643250.0
+  },
+  {
+   "key": "TW:3661",
+   "code_raw": "3661",
+   "name": "世芯-KY",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 1000.0,
+   "weight": 0.0,
+   "amount_twd": 4230000.0
+  },
+  {
+   "key": "TW:3008",
+   "code_raw": "3008",
+   "name": "大立光",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 2000.0,
+   "weight": 0.0,
+   "amount_twd": 9510000.0
+  },
+  {
+   "key": "TW:4958",
+   "code_raw": "4958",
+   "name": "臻鼎-KY",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 1000.0,
+   "weight": 0.0,
+   "amount_twd": 407500.0
+  },
+  {
+   "key": "TW:2382",
+   "code_raw": "2382",
+   "name": "廣達",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 1000.0,
+   "weight": 0.0,
+   "amount_twd": 276500.0
+  },
+  {
+   "key": "TW:4551",
+   "code_raw": "4551",
+   "name": "智伸科",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 40000.0,
+   "weight": 0.0,
+   "amount_twd": 5280000.0
+  },
+  {
+   "key": "TW:2408",
+   "code_raw": "2408",
+   "name": "南亞科",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 1000.0,
+   "weight": 0.0,
+   "amount_twd": 369000.0
+  },
+  {
+   "key": "TW:2637",
+   "code_raw": "2637",
+   "name": "慧洋-KY",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 1000.0,
+   "weight": 0.0,
+   "amount_twd": 89900.0
+  },
+  {
+   "key": "TW:2360",
+   "code_raw": "2360",
+   "name": "致茂",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 1000.0,
+   "weight": 0.0,
+   "amount_twd": 1290000.0
+  },
+  {
+   "key": "TW:1802",
+   "code_raw": "1802",
+   "name": "台玻",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 1000.0,
+   "weight": 0.0,
+   "amount_twd": 68200.0
+  },
+  {
+   "key": "TW:5347",
+   "code_raw": "5347",
+   "name": "世界",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 1000.0,
+   "weight": 0.0,
+   "amount_twd": 126500.0
+  },
+  {
+   "key": "TW:2481",
+   "code_raw": "2481",
+   "name": "強茂",
+   "market": "TW",
+   "currency": "TWD",
+   "shares": 5000.0,
+   "weight": 0.0,
+   "amount_twd": 517500.0
+  }
+ ],
+ "assets": {
+  "stock_twd": 270829101710.0,
+  "stock_pct_reported": 91.0891,
+  "rp_twd": 7594214008.0,
+  "rp_items": [
+   {
+    "name": "附買回債券",
+    "amount_twd": 7594214008.0
+   }
+  ],
+  "cash_twd": 28085837711.0,
+  "futures_margin_twd": 8165057354.0,
+  "receivable_payable_twd": -13295562142.0,
+  "redemption_payable_twd": 0.0,
+  "bond_twd": 0.0,
+  "other_twd": 0.0,
+  "other_items": [],
+  "futures": [
+   {
+    "code": "TX",
+    "name": "台指期貨",
+    "side": "long",
+    "contracts": 1533.0,
+    "notional_twd": 12734937600.0,
+    "month": "2026/12",
+    "weight": 4.28
+   }
+  ],
+  "fx": {},
+  "cash_is_residual": false
+ },
+ "notes": [],
+ "digest": "f64c2fba2608"
+}

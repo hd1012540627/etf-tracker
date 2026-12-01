@@ -10,37 +10,37 @@
       "stock_pct": 87.51
      },
      "end": {
-      "date": "2026-11-30",
-      "cash_other_pct": 12.49,
-      "stock_pct": 87.51
+      "date": "2026-12-01",
+      "cash_other_pct": 11.4,
+      "stock_pct": 88.6
      },
-     "net_active_twd": 12789874.0,
+     "net_active_twd": 39246154.0,
      "top_buys": [
       {
        "name": "台積電",
-       "twd": 1349404.0
+       "twd": 4053732.0
       },
       {
        "name": "Advantest Corp",
-       "twd": 647619.0
-      },
-      {
-       "name": "奇鋐",
-       "twd": 499231.0
+       "twd": 1941581.0
       },
       {
        "name": "創意電子",
-       "twd": 490996.0
+       "twd": 1572604.0
+      },
+      {
+       "name": "奇鋐",
+       "twd": 1459979.0
       },
       {
        "name": "聯發科",
-       "twd": 448424.0
+       "twd": 1384223.0
       }
      ],
      "top_sells": [],
      "new": [],
      "exit": [],
-     "cash_other_change_pp": 0.0
+     "cash_other_change_pp": -1.09
     },
     "00981A": {
      "start": {
@@ -49,37 +49,41 @@
       "stock_pct": 87.9069
      },
      "end": {
-      "date": "2026-11-30",
-      "cash_other_pct": 12.0931,
-      "stock_pct": 87.9069
+      "date": "2026-12-01",
+      "cash_other_pct": 8.9109,
+      "stock_pct": 91.0891
      },
-     "net_active_twd": 7891096672.0,
+     "net_active_twd": 16487097363.0,
      "top_buys": [
       {
+       "name": "台光電",
+       "twd": 3603364995.0
+      },
+      {
        "name": "聯發科",
-       "twd": 2117299611.0
+       "twd": 3217586756.0
+      },
+      {
+       "name": "景碩",
+       "twd": 2920277000.0
       },
       {
        "name": "日月光投控",
-       "twd": 1521686524.0
+       "twd": 2123202370.0
       },
       {
        "name": "奇鋐",
-       "twd": 865213704.0
-      },
-      {
-       "name": "台積電",
-       "twd": 589720976.0
-      },
-      {
-       "name": "台光電",
-       "twd": 544703040.0
+       "twd": 881161378.0
       }
      ],
      "top_sells": [
       {
+       "name": "緯穎",
+       "twd": -399163296.0
+      },
+      {
        "name": "南電",
-       "twd": -351913762.0
+       "twd": -350271206.0
       },
       {
        "name": "新日興",
@@ -87,12 +91,14 @@
       }
      ],
      "new": [
+      "嘉澤",
+      "景碩",
       "穩懋"
      ],
      "exit": [
       "新日興"
      ],
-     "cash_other_change_pp": 0.0
+     "cash_other_change_pp": -3.18
     },
     "00997A": {
      "start": {
@@ -101,22 +107,31 @@
       "stock_pct": 89.7204
      },
      "end": {
-      "date": "2026-11-30",
-      "cash_other_pct": 10.2796,
-      "stock_pct": 89.7204
+      "date": "2026-12-01",
+      "cash_other_pct": 9.4631,
+      "stock_pct": 90.5369
      },
-     "net_active_twd": 0.0,
-     "top_buys": [],
+     "net_active_twd": 48498851.0,
+     "top_buys": [
+      {
+       "name": "帕蘭提爾科技公司",
+       "twd": 38093082.0
+      },
+      {
+       "name": "Palo Alto Networks Inc",
+       "twd": 10405769.0
+      }
+     ],
      "top_sells": [],
      "new": [],
      "exit": [],
-     "cash_other_change_pp": 0.0
+     "cash_other_change_pp": -0.82
     }
    },
    "summary": [
-    "00412A：主動淨買 0.13 億，現金及其他 12.49%（+0.00 個百分點）；加碼最多：台積電、Advantest Corp、奇鋐",
-    "00981A：主動淨買 78.91 億，現金及其他 12.09%（+0.00 個百分點）；加碼最多：聯發科、日月光投控、奇鋐；減碼最多：南電、新日興；新增：穩懋；剔除：新日興",
-    "00997A：主動淨買 0.00 億，現金及其他 10.28%（+0.00 個百分點）"
+    "00412A：主動淨買 0.39 億，現金及其他 11.40%（-1.09 個百分點）；加碼最多：台積電、Advantest Corp、創意電子",
+    "00981A：主動淨買 164.87 億，現金及其他 8.91%（-3.18 個百分點）；加碼最多：台光電、聯發科、景碩；減碼最多：緯穎、南電、新日興；新增：嘉澤、景碩、穩懋；剔除：新日興",
+    "00997A：主動淨買 0.48 億，現金及其他 9.46%（-0.82 個百分點）；加碼最多：帕蘭提爾科技公司、Palo Alto Networks Inc"
    ]
   },
   {
@@ -1151,6 +1166,129 @@
  ],
  "month": [
   {
+   "period": "2026-12",
+   "etfs": {
+    "00412A": {
+     "start": {
+      "date": "2026-12-01",
+      "cash_other_pct": 11.4,
+      "stock_pct": 88.6
+     },
+     "end": {
+      "date": "2026-12-01",
+      "cash_other_pct": 11.4,
+      "stock_pct": 88.6
+     },
+     "net_active_twd": 26414864.0,
+     "top_buys": [
+      {
+       "name": "台積電",
+       "twd": 2704328.0
+      },
+      {
+       "name": "Advantest Corp",
+       "twd": 1285391.0
+      },
+      {
+       "name": "創意電子",
+       "twd": 1081608.0
+      },
+      {
+       "name": "奇鋐",
+       "twd": 960748.0
+      },
+      {
+       "name": "聯發科",
+       "twd": 935799.0
+      }
+     ],
+     "top_sells": [],
+     "new": [],
+     "exit": [],
+     "cash_other_change_pp": 0.0
+    },
+    "00981A": {
+     "start": {
+      "date": "2026-12-01",
+      "cash_other_pct": 8.9109,
+      "stock_pct": 91.0891
+     },
+     "end": {
+      "date": "2026-12-01",
+      "cash_other_pct": 8.9109,
+      "stock_pct": 91.0891
+     },
+     "net_active_twd": 8596000691.0,
+     "top_buys": [
+      {
+       "name": "台光電",
+       "twd": 3058661955.0
+      },
+      {
+       "name": "景碩",
+       "twd": 2920277000.0
+      },
+      {
+       "name": "聯發科",
+       "twd": 1100287145.0
+      },
+      {
+       "name": "嘉澤",
+       "twd": 611940000.0
+      },
+      {
+       "name": "日月光投控",
+       "twd": 601515846.0
+      }
+     ],
+     "top_sells": [
+      {
+       "name": "緯穎",
+       "twd": -469366170.0
+      }
+     ],
+     "new": [
+      "嘉澤",
+      "景碩"
+     ],
+     "exit": [],
+     "cash_other_change_pp": 0.0
+    },
+    "00997A": {
+     "start": {
+      "date": "2026-12-01",
+      "cash_other_pct": 9.4631,
+      "stock_pct": 90.5369
+     },
+     "end": {
+      "date": "2026-12-01",
+      "cash_other_pct": 9.4631,
+      "stock_pct": 90.5369
+     },
+     "net_active_twd": 48498851.0,
+     "top_buys": [
+      {
+       "name": "帕蘭提爾科技公司",
+       "twd": 38093082.0
+      },
+      {
+       "name": "Palo Alto Networks Inc",
+       "twd": 10405769.0
+      }
+     ],
+     "top_sells": [],
+     "new": [],
+     "exit": [],
+     "cash_other_change_pp": 0.0
+    }
+   },
+   "summary": [
+    "00412A：主動淨買 0.26 億，現金及其他 11.40%（+0.00 個百分點）；加碼最多：台積電、Advantest Corp、創意電子",
+    "00981A：主動淨買 85.96 億，現金及其他 8.91%（+0.00 個百分點）；加碼最多：台光電、景碩、聯發科；減碼最多：緯穎；新增：嘉澤、景碩",
+    "00997A：主動淨買 0.48 億，現金及其他 9.46%（+0.00 個百分點）；加碼最多：帕蘭提爾科技公司、Palo Alto Networks Inc"
+   ]
+  },
+  {
    "period": "2026-11",
    "etfs": {
     "00412A": {
@@ -1164,7 +1302,7 @@
       "cash_other_pct": 12.49,
       "stock_pct": 87.51
      },
-     "net_active_twd": 444641450.0,
+     "net_active_twd": 444682866.0,
      "top_buys": [
       {
        "name": "台光電子",
@@ -1176,15 +1314,15 @@
       },
       {
        "name": "Intel Corp",
-       "twd": 115125095.0
+       "twd": 115131518.0
       },
       {
        "name": "Hua Hong Semiconductor Ltd",
-       "twd": 106595091.0
+       "twd": 106595429.0
       },
       {
        "name": "Marvell Technology Inc",
-       "twd": 82704601.0
+       "twd": 82705372.0
       }
      ],
      "top_sells": [
