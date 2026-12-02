@@ -2282,5 +2282,46 @@
    "櫃買開放資料：13704 檔，資料日 2026-12-01"
   ],
   "end": "2026-12-02T06:03:26+08:00"
+ },
+ {
+  "start": "2026-12-03T06:23:59+08:00",
+  "mode": "full",
+  "browser": false,
+  "trigger": "schedule",
+  "fetch": [
+   {
+    "etf": "00412A",
+    "time": "2026-12-03T06:23:59+08:00",
+    "mode": "requests",
+    "result": "new",
+    "position_date": "2026-12-02",
+    "n_holdings": 53,
+    "ok": true
+   },
+   {
+    "etf": "00981A",
+    "time": "2026-12-03T06:24:01+08:00",
+    "mode": "requests",
+    "result": "new",
+    "position_date": "2026-12-02",
+    "n_holdings": 52,
+    "ok": true
+   },
+   {
+    "etf": "00997A",
+    "time": "2026-12-03T06:24:03+08:00",
+    "mode": "requests",
+    "result": "new",
+    "position_date": "2026-12-02",
+    "n_holdings": 42,
+    "ok": true
+   }
+  ],
+  "price_errors": [],
+  "price_diag": [
+   "證交所開放資料：1396 檔，資料日 2026-12-02",
+   "櫃買開放資料：13711 檔，資料日 2026-12-02"
+  ],
+  "end": "2026-12-03T06:24:27+08:00"
  }
 ]
