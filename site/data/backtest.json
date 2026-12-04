@@ -57,7 +57,7 @@
    "active_net_twd": -5175090528.0,
    "breadth": -38.0,
    "fwd5": 3.649,
-   "fwd20": 0.602
+   "fwd20": 1.127
   },
   {
    "date": "2026-11-06",
@@ -65,7 +65,7 @@
    "active_net_twd": -1202791622.0,
    "breadth": -96.4,
    "fwd5": 10.008,
-   "fwd20": 5.617
+   "fwd20": 4.253
   },
   {
    "date": "2026-11-09",
@@ -154,40 +154,40 @@
   {
    "date": "2026-11-25",
    "cash_other_pct": 18.8183,
-   "active_net_twd": 7042009632.0,
+   "active_net_twd": 7040168099.0,
    "breadth": 15.4,
    "fwd5": 8.002
   },
   {
    "date": "2026-11-26",
    "cash_other_pct": 15.314,
-   "active_net_twd": 8313454795.0,
+   "active_net_twd": 8310947722.0,
    "breadth": 91.5,
-   "fwd5": 6.828
+   "fwd5": 7.385
   },
   {
    "date": "2026-11-27",
    "cash_other_pct": 15.3114,
-   "active_net_twd": 155056721.0,
+   "active_net_twd": 154696832.0,
    "breadth": 98.1,
-   "fwd5": 6.674
+   "fwd5": 5.297
   },
   {
    "date": "2026-11-30",
    "cash_other_pct": 12.0505,
-   "active_net_twd": 7903927962.0,
+   "active_net_twd": 7903283128.0,
    "breadth": 96.2
   },
   {
    "date": "2026-12-01",
    "cash_other_pct": 8.983,
-   "active_net_twd": 8671237680.0,
+   "active_net_twd": 8671199652.0,
    "breadth": 97.0
   },
   {
    "date": "2026-12-02",
    "cash_other_pct": 7.9291,
-   "active_net_twd": 3633055174.0,
+   "active_net_twd": 3632203694.0,
    "breadth": 94.4
   },
   {

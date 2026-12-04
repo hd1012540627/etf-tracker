@@ -14,7 +14,7 @@
       "cash_other_pct": 10.81,
       "stock_pct": 89.19
      },
-     "net_active_twd": 73019711.0,
+     "net_active_twd": 73016436.0,
      "top_buys": [
       {
        "name": "台積電",
@@ -53,7 +53,7 @@
       "cash_other_pct": 6.9346,
       "stock_pct": 93.0654
      },
-     "net_active_twd": 21963018022.0,
+     "net_active_twd": 21961486955.0,
      "top_buys": [
       {
        "name": "台光電",
@@ -156,7 +156,7 @@
    },
    "summary": [
     "00412A：主動淨買 0.73 億，現金及其他 10.81%（-1.68 個百分點）；加碼最多：台積電、Advantest Corp、創意電子",
-    "00981A：主動淨買 219.63 億，現金及其他 6.93%（-5.16 個百分點）；加碼最多：台光電、景碩、聯發科；減碼最多：南電、緯穎、穩懋；新增：嘉澤、景碩、穩懋；剔除：南電、大立光、新日興、穩懋",
+    "00981A：主動淨買 219.61 億，現金及其他 6.93%（-5.16 個百分點）；加碼最多：台光電、景碩、聯發科；減碼最多：南電、緯穎、穩懋；新增：嘉澤、景碩、穩懋；剔除：南電、大立光、新日興、穩懋",
     "00997A：主動淨買 3.52 億，現金及其他 6.03%（-4.25 個百分點）；加碼最多：三星電機、Cloudflare公司、SharkNinja公司；新增：Cloudflare公司、三星電機"
    ]
   },
@@ -174,7 +174,7 @@
       "cash_other_pct": 12.87,
       "stock_pct": 87.13
      },
-     "net_active_twd": 477312697.0,
+     "net_active_twd": 477331458.0,
      "top_buys": [
       {
        "name": "NVIDIA Corp",
@@ -248,7 +248,7 @@
       "cash_other_pct": 15.5122,
       "stock_pct": 84.4878
      },
-     "net_active_twd": -19469121173.0,
+     "net_active_twd": -19473848429.0,
      "top_buys": [
       {
        "name": "貿聯-KY",
@@ -370,7 +370,7 @@
    },
    "summary": [
     "00412A：主動淨買 4.77 億，現金及其他 12.87%（-9.23 個百分點）；加碼最多：NVIDIA Corp、Hua Hong Semiconductor Ltd、Marvell Technology Inc；減碼最多：Taiyo Yuden Co Ltd、Sumitomo Electric Industries Ltd、Disco Corp；新增：Fujikura Ltd、Hoya Corp、Hua Hong Semiconductor Ltd、Marvell Technology Inc、NVIDIA Corp；剔除：Credo Technology Group Holding Ltd、Disco Corp、Mitsui Mining & Smelting Co Ltd、Sumitomo Electric Industries Ltd、Taiyo Yuden Co Ltd",
-    "00981A：主動淨賣 194.69 億，現金及其他 15.51%（+5.52 個百分點）；加碼最多：貿聯-KY、日月光投控、緯穎；減碼最多：台積電、聯發科、南電；新增：中砂、長榮航；剔除：南茂",
+    "00981A：主動淨賣 194.74 億，現金及其他 15.51%（+5.52 個百分點）；加碼最多：貿聯-KY、日月光投控、緯穎；減碼最多：台積電、聯發科、南電；新增：中砂、長榮航；剔除：南茂",
     "00997A：主動淨賣 2.71 億，現金及其他 10.62%（+5.85 個百分點）；加碼最多：晟碟公司（德拉瓦州）、SharkNinja公司、蘋果公司；減碼最多：欣興、台光電、布魯姆能源公司；剔除：台光電、布魯姆能源公司、欣興、芯源系統有限公司"
    ]
   },
@@ -1205,7 +1205,7 @@
       "cash_other_pct": 10.81,
       "stock_pct": 89.19
      },
-     "net_active_twd": 60188421.0,
+     "net_active_twd": 60185911.0,
      "top_buys": [
       {
        "name": "台積電",
@@ -1244,7 +1244,7 @@
       "cash_other_pct": 6.9346,
       "stock_pct": 93.0654
      },
-     "net_active_twd": 14071921350.0,
+     "net_active_twd": 14071034352.0,
      "top_buys": [
       {
        "name": "台光電",
@@ -1341,7 +1341,7 @@
    },
    "summary": [
     "00412A：主動淨買 0.60 億，現金及其他 10.81%（-0.59 個百分點）；加碼最多：台積電、Advantest Corp、創意電子",
-    "00981A：主動淨買 140.72 億，現金及其他 6.93%（-1.98 個百分點）；加碼最多：台光電、景碩、聯發科；減碼最多：南電、緯穎、穩懋；新增：嘉澤、景碩；剔除：南電、大立光、穩懋",
+    "00981A：主動淨買 140.71 億，現金及其他 6.93%（-1.98 個百分點）；加碼最多：台光電、景碩、聯發科；減碼最多：南電、緯穎、穩懋；新增：嘉澤、景碩；剔除：南電、大立光、穩懋",
     "00997A：主動淨買 3.52 億，現金及其他 6.03%（-3.43 個百分點）；加碼最多：三星電機、Cloudflare公司、SharkNinja公司；新增：Cloudflare公司、三星電機"
    ]
   },
@@ -1359,7 +1359,7 @@
       "cash_other_pct": 12.49,
       "stock_pct": 87.51
      },
-     "net_active_twd": 444682866.0,
+     "net_active_twd": 444700862.0,
      "top_buys": [
       {
        "name": "台光電子",
@@ -1444,7 +1444,7 @@
       "cash_other_pct": 12.0931,
       "stock_pct": 87.9069
      },
-     "net_active_twd": -18961007152.0,
+     "net_active_twd": -18966378477.0,
      "top_buys": [
       {
        "name": "台積電",
@@ -1589,7 +1589,7 @@
    },
    "summary": [
     "00412A：主動淨買 4.45 億，現金及其他 12.49%（-3.85 個百分點）；加碼最多：台光電子、南亞、Intel Corp；減碼最多：Shengyi Technology Co Ltd、Taiyo Yuden Co Ltd、Lattice Semiconductor Corp；新增：Fujikura Ltd、Hoya Corp、Hua Hong Semiconductor Ltd、Intel Corp、Marvell Technology Inc；剔除：Credo Technology Group Holding Ltd、Disco Corp、Lattice Semiconductor Corp、MaxLinear Inc、Mitsui Mining & Smelting Co Ltd",
-    "00981A：主動淨賣 189.61 億，現金及其他 12.09%（+6.45 個百分點）；加碼最多：台積電、日月光投控、貿聯-KY；減碼最多：南電、台光電、聯電；新增：中信金、中砂、台玻、智伸科、穩懋；剔除：勤誠、南茂、新日興、環球晶、美律",
+    "00981A：主動淨賣 189.66 億，現金及其他 12.09%（+6.45 個百分點）；加碼最多：台積電、日月光投控、貿聯-KY；減碼最多：南電、台光電、聯電；新增：中信金、中砂、台玻、智伸科、穩懋；剔除：勤誠、南茂、新日興、環球晶、美律",
     "00997A：主動淨買 0.56 億，現金及其他 10.28%（+0.90 個百分點）；加碼最多：ADVANCED MICRO DEVICES、艾伯維公司、晟碟公司（德拉瓦州）；減碼最多：魯門特姆控股公司、Dynatrace公司、Okta公司；新增：JFrog有限公司、SharkNinja公司、UNITY、艾伯維公司、芯源系統有限公司；剔除：Dynatrace公司、Okta公司、Snowflake公司、三星電機、台光電"
    ]
   },
