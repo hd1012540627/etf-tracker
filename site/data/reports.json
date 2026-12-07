@@ -14,7 +14,7 @@
       "cash_other_pct": 12.09,
       "stock_pct": 87.91
      },
-     "net_active_twd": -96931100.0,
+     "net_active_twd": -96928320.0,
      "top_buys": [
       {
        "name": "台積電",
@@ -22,7 +22,7 @@
       },
       {
        "name": "Advantest Corp",
-       "twd": 2249888.0
+       "twd": 2250996.0
       },
       {
        "name": "創意電子",
@@ -1381,7 +1381,7 @@
       "cash_other_pct": 12.09,
       "stock_pct": 87.91
      },
-     "net_active_twd": -36746213.0,
+     "net_active_twd": -36743433.0,
      "top_buys": [
       {
        "name": "台積電",
@@ -1389,7 +1389,7 @@
       },
       {
        "name": "Advantest Corp",
-       "twd": 5227441.0
+       "twd": 5228549.0
       },
       {
        "name": "創意電子",
