@@ -7,9 +7,9 @@
     "metric": "stock_pct",
     "op": ">=",
     "limit": 70,
-    "value": 87.91,
+    "value": 87.97,
     "status": "符合",
-    "margin": 17.91,
+    "margin": 17.97,
     "note": null
    },
    {
@@ -18,9 +18,9 @@
     "metric": "max_weight",
     "op": "<=",
     "limit": 10,
-    "value": 9.19,
+    "value": 9.24,
     "status": "接近邊界",
-    "margin": 0.81,
+    "margin": 0.76,
     "note": null
    },
    {
@@ -30,9 +30,9 @@
     "op": ">=",
     "limit": 60,
     "approx": true,
-    "value": 75.58,
+    "value": 75.48,
     "status": "符合",
-    "margin": 15.58,
+    "margin": 15.48,
     "note": null
    }
   ],
@@ -138,9 +138,9 @@
     "metric": "stock_pct",
     "op": ">=",
     "limit": 70,
-    "value": 94.64,
+    "value": 94.68,
     "status": "符合",
-    "margin": 24.64,
+    "margin": 24.68,
     "note": null
    },
    {
@@ -279,9 +279,9 @@
     "metric": "stock_pct",
     "op": ">=",
     "limit": 70,
-    "value": 94.82,
+    "value": 94.68,
     "status": "符合",
-    "margin": 24.82,
+    "margin": 24.68,
     "note": null
    },
    {
@@ -290,9 +290,9 @@
     "metric": "max_weight",
     "op": "<=",
     "limit": 10,
-    "value": 5.26,
+    "value": 5.53,
     "status": "符合",
-    "margin": 4.74,
+    "margin": 4.47,
     "note": null
    },
    {
@@ -302,9 +302,9 @@
     "op": ">=",
     "limit": 60,
     "approx": true,
-    "value": 88.19,
+    "value": 88.02,
     "status": "符合",
-    "margin": 28.19,
+    "margin": 28.02,
     "note": null
    }
   ],

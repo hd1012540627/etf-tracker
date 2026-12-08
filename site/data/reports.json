@@ -10,31 +10,31 @@
       "stock_pct": 87.91
      },
      "end": {
-      "date": "2026-12-07",
-      "cash_other_pct": 12.09,
-      "stock_pct": 87.91
+      "date": "2026-12-08",
+      "cash_other_pct": 12.03,
+      "stock_pct": 87.97
      },
-     "net_active_twd": -96928320.0,
+     "net_active_twd": -22952201.0,
      "top_buys": [
       {
+       "name": "SiTime Corp",
+       "twd": 28310967.0
+      },
+      {
        "name": "台積電",
-       "twd": 4483234.0
+       "twd": 9299043.0
       },
       {
        "name": "Advantest Corp",
-       "twd": 2250996.0
+       "twd": 4724386.0
       },
       {
        "name": "創意電子",
-       "twd": 2006692.0
+       "twd": 4148896.0
       },
       {
        "name": "奇鋐",
-       "twd": 1503827.0
-      },
-      {
-       "name": "聯發科",
-       "twd": 1480023.0
+       "twd": 3155212.0
       }
      ],
      "top_sells": [
@@ -44,22 +44,22 @@
       },
       {
        "name": "聯亞光電",
-       "twd": -32696858.0
+       "twd": -32490411.0
       },
       {
        "name": "南電",
-       "twd": -6242873.0
+       "twd": -5756989.0
       },
       {
        "name": "嘉基",
-       "twd": -5202009.0
+       "twd": -4922276.0
       }
      ],
      "new": [],
      "exit": [
       "精材"
      ],
-     "cash_other_change_pp": 0.0
+     "cash_other_change_pp": -0.06
     },
     "00981A": {
      "start": {
@@ -68,37 +68,41 @@
       "stock_pct": 94.6392
      },
      "end": {
-      "date": "2026-12-07",
-      "cash_other_pct": 5.3608,
-      "stock_pct": 94.6392
+      "date": "2026-12-08",
+      "cash_other_pct": 5.3232,
+      "stock_pct": 94.6768
      },
-     "net_active_twd": 5191883273.0,
+     "net_active_twd": 5364130305.0,
      "top_buys": [
       {
        "name": "日月光投控",
-       "twd": 1256023125.0
+       "twd": 1280837610.0
       },
       {
        "name": "台積電",
-       "twd": 780900000.0
+       "twd": 853339908.0
       },
       {
        "name": "創意",
-       "twd": 657402994.0
+       "twd": 670055612.0
       },
       {
        "name": "聯發科",
-       "twd": 442154961.0
+       "twd": 483917012.0
       },
       {
        "name": "台光電",
-       "twd": 394649963.0
+       "twd": 431020180.0
       }
      ],
      "top_sells": [
       {
        "name": "緯穎",
-       "twd": -900594162.0
+       "twd": -896587340.0
+      },
+      {
+       "name": "中砂",
+       "twd": -239370729.0
       },
       {
        "name": "世芯-KY",
@@ -111,7 +115,7 @@
      "exit": [
       "世芯-KY"
      ],
-     "cash_other_change_pp": 0.0
+     "cash_other_change_pp": -0.04
     },
     "00997A": {
      "start": {
@@ -120,45 +124,45 @@
       "stock_pct": 94.8219
      },
      "end": {
-      "date": "2026-12-07",
-      "cash_other_pct": 5.1781,
-      "stock_pct": 94.8219
+      "date": "2026-12-08",
+      "cash_other_pct": 5.3232,
+      "stock_pct": 94.6768
      },
-     "net_active_twd": 58523148.0,
+     "net_active_twd": 40369108.0,
      "top_buys": [
       {
        "name": "希捷科技控股公開有限公司",
-       "twd": 140559215.0
+       "twd": 133483699.0
       },
       {
        "name": "防特網公司",
-       "twd": 105392095.0
+       "twd": 101005586.0
       },
       {
        "name": "名幸電子股份有限公司",
-       "twd": 82599342.0
+       "twd": 82924601.0
+      },
+      {
+       "name": "Palo Alto Networks Inc",
+       "twd": 61731916.0
       },
       {
        "name": "三星電機",
-       "twd": 60614568.0
-      },
-      {
-       "name": "美光科技公司",
-       "twd": 45986595.0
+       "twd": 61483586.0
       }
      ],
      "top_sells": [
       {
        "name": "微軟公司",
-       "twd": -243794211.0
+       "twd": -298983411.0
+      },
+      {
+       "name": "太空探索科技公司",
+       "twd": -107019777.0
       },
       {
        "name": "Veeva系統公司",
        "twd": -94939633.0
-      },
-      {
-       "name": "太空探索科技公司",
-       "twd": -70873425.0
       }
      ],
      "new": [
@@ -167,13 +171,13 @@
      "exit": [
       "Veeva系統公司"
      ],
-     "cash_other_change_pp": 0.0
+     "cash_other_change_pp": 0.15
     }
    },
    "summary": [
-    "00412A：主動淨賣 0.97 億，現金及其他 12.09%（+0.00 個百分點）；加碼最多：台積電、Advantest Corp、創意電子；減碼最多：精材、聯亞光電、南電；剔除：精材",
-    "00981A：主動淨買 51.92 億，現金及其他 5.36%（+0.00 個百分點）；加碼最多：日月光投控、台積電、創意；減碼最多：緯穎、世芯-KY；新增：光寶科；剔除：世芯-KY",
-    "00997A：主動淨買 0.59 億，現金及其他 5.18%（+0.00 個百分點）；加碼最多：希捷科技控股公開有限公司、防特網公司、名幸電子股份有限公司；減碼最多：微軟公司、Veeva系統公司、太空探索科技公司；新增：名幸電子股份有限公司；剔除：Veeva系統公司"
+    "00412A：主動淨賣 0.23 億，現金及其他 12.03%（-0.06 個百分點）；加碼最多：SiTime Corp、台積電、Advantest Corp；減碼最多：精材、聯亞光電、南電；剔除：精材",
+    "00981A：主動淨買 53.64 億，現金及其他 5.32%（-0.04 個百分點）；加碼最多：日月光投控、台積電、創意；減碼最多：緯穎、中砂、世芯-KY；新增：光寶科；剔除：世芯-KY",
+    "00997A：主動淨買 0.40 億，現金及其他 5.32%（+0.15 個百分點）；加碼最多：希捷科技控股公開有限公司、防特網公司、名幸電子股份有限公司；減碼最多：微軟公司、太空探索科技公司、Veeva系統公司；新增：名幸電子股份有限公司；剔除：Veeva系統公司"
    ]
   },
   {
@@ -190,7 +194,7 @@
       "cash_other_pct": 10.81,
       "stock_pct": 89.19
      },
-     "net_active_twd": 73015412.0,
+     "net_active_twd": 72642975.0,
      "top_buys": [
       {
        "name": "台積電",
@@ -350,7 +354,7 @@
       "cash_other_pct": 12.87,
       "stock_pct": 87.13
      },
-     "net_active_twd": 477331458.0,
+     "net_active_twd": 478766356.0,
      "top_buys": [
       {
        "name": "NVIDIA Corp",
@@ -545,7 +549,7 @@
     }
    },
    "summary": [
-    "00412A：主動淨買 4.77 億，現金及其他 12.87%（-9.23 個百分點）；加碼最多：NVIDIA Corp、Hua Hong Semiconductor Ltd、Marvell Technology Inc；減碼最多：Taiyo Yuden Co Ltd、Sumitomo Electric Industries Ltd、Disco Corp；新增：Fujikura Ltd、Hoya Corp、Hua Hong Semiconductor Ltd、Marvell Technology Inc、NVIDIA Corp；剔除：Credo Technology Group Holding Ltd、Disco Corp、Mitsui Mining & Smelting Co Ltd、Sumitomo Electric Industries Ltd、Taiyo Yuden Co Ltd",
+    "00412A：主動淨買 4.79 億，現金及其他 12.87%（-9.23 個百分點）；加碼最多：NVIDIA Corp、Hua Hong Semiconductor Ltd、Marvell Technology Inc；減碼最多：Taiyo Yuden Co Ltd、Sumitomo Electric Industries Ltd、Disco Corp；新增：Fujikura Ltd、Hoya Corp、Hua Hong Semiconductor Ltd、Marvell Technology Inc、NVIDIA Corp；剔除：Credo Technology Group Holding Ltd、Disco Corp、Mitsui Mining & Smelting Co Ltd、Sumitomo Electric Industries Ltd、Taiyo Yuden Co Ltd",
     "00981A：主動淨賣 194.74 億，現金及其他 15.51%（+5.52 個百分點）；加碼最多：貿聯-KY、日月光投控、緯穎；減碼最多：台積電、聯發科、南電；新增：中砂、長榮航；剔除：南茂",
     "00997A：主動淨賣 2.71 億，現金及其他 10.62%（+5.85 個百分點）；加碼最多：晟碟公司（德拉瓦州）、SharkNinja公司、蘋果公司；減碼最多：欣興、台光電、布魯姆能源公司；剔除：台光電、布魯姆能源公司、欣興、芯源系統有限公司"
    ]
@@ -564,7 +568,7 @@
       "cash_other_pct": 20.67,
       "stock_pct": 79.33
      },
-     "net_active_twd": -79664346.0,
+     "net_active_twd": -79642839.0,
      "top_buys": [
       {
        "name": "Intel Corp",
@@ -770,7 +774,7 @@
       "cash_other_pct": 16.95,
       "stock_pct": 83.05
      },
-     "net_active_twd": 143230195.0,
+     "net_active_twd": 143390921.0,
      "top_buys": [
       {
        "name": "台光電子",
@@ -977,7 +981,7 @@
       "cash_other_pct": 19.98,
       "stock_pct": 80.02
      },
-     "net_active_twd": -109026970.0,
+     "net_active_twd": -107320267.0,
      "top_buys": [
       {
        "name": "南亞",
@@ -1156,7 +1160,7 @@
     }
    },
    "summary": [
-    "00412A：主動淨賣 1.09 億，現金及其他 19.98%（+3.64 個百分點）；加碼最多：南亞、台光電子、台積電；減碼最多：創意電子、Advantest Corp、大立光電",
+    "00412A：主動淨賣 1.07 億，現金及其他 19.98%（+3.64 個百分點）；加碼最多：南亞、台光電子、台積電；減碼最多：創意電子、Advantest Corp、大立光電",
     "00981A：主動淨賣 69.51 億，現金及其他 8.70%（+3.06 個百分點）；加碼最多：台積電、日月光投控、台玻；減碼最多：台光電、欣興、奇鋐；新增：中信金、台玻；剔除：勤誠、環球晶",
     "00997A：主動淨賣 4.59 億，現金及其他 14.56%（+5.18 個百分點）；加碼最多：芯源系統有限公司、德州儀器公司、蘋果公司；減碼最多：揖斐電有限公司、魯門特姆控股公司、三星電機；新增：芯源系統有限公司；剔除：三星電機、愛德萬測試、揖斐電有限公司"
    ]
@@ -1377,31 +1381,31 @@
       "stock_pct": 88.6
      },
      "end": {
-      "date": "2026-12-07",
-      "cash_other_pct": 12.09,
-      "stock_pct": 87.91
+      "date": "2026-12-08",
+      "cash_other_pct": 12.03,
+      "stock_pct": 87.97
      },
-     "net_active_twd": -36743433.0,
+     "net_active_twd": 36925161.0,
      "top_buys": [
       {
+       "name": "SiTime Corp",
+       "twd": 28464730.0
+      },
+      {
        "name": "台積電",
-       "twd": 10634672.0
+       "twd": 15450481.0
       },
       {
        "name": "Advantest Corp",
-       "twd": 5228549.0
+       "twd": 7701939.0
       },
       {
        "name": "創意電子",
-       "twd": 4525003.0
+       "twd": 6667207.0
       },
       {
        "name": "奇鋐",
-       "twd": 3687664.0
-      },
-      {
-       "name": "聯發科",
-       "twd": 3535357.0
+       "twd": 5339049.0
       }
      ],
      "top_sells": [
@@ -1411,22 +1415,22 @@
       },
       {
        "name": "聯亞光電",
-       "twd": -32094400.0
+       "twd": -31887953.0
       },
       {
        "name": "南電",
-       "twd": -5499690.0
+       "twd": -5013806.0
       },
       {
        "name": "嘉基",
-       "twd": -4763872.0
+       "twd": -4484139.0
       }
      ],
      "new": [],
      "exit": [
       "精材"
      ],
-     "cash_other_change_pp": 0.69
+     "cash_other_change_pp": 0.63
     },
     "00981A": {
      "start": {
@@ -1435,37 +1439,37 @@
       "stock_pct": 91.0891
      },
      "end": {
-      "date": "2026-12-07",
-      "cash_other_pct": 5.3608,
-      "stock_pct": 94.6392
+      "date": "2026-12-08",
+      "cash_other_pct": 5.3232,
+      "stock_pct": 94.6768
      },
-     "net_active_twd": 19262838066.0,
+     "net_active_twd": 19435085098.0,
      "top_buys": [
       {
        "name": "台光電",
-       "twd": 5804945176.0
+       "twd": 5841315393.0
       },
       {
        "name": "景碩",
-       "twd": 3863653863.0
+       "twd": 3868831137.0
       },
       {
        "name": "日月光投控",
-       "twd": 2127306525.0
+       "twd": 2152121010.0
       },
       {
        "name": "聯發科",
-       "twd": 2024478052.0
+       "twd": 2066240103.0
       },
       {
        "name": "台積電",
-       "twd": 1684730807.0
+       "twd": 1757170715.0
       }
      ],
      "top_sells": [
       {
        "name": "緯穎",
-       "twd": -2265778930.0
+       "twd": -2261772108.0
       },
       {
        "name": "南電",
@@ -1476,12 +1480,12 @@
        "twd": -471794235.0
       },
       {
-       "name": "大立光",
-       "twd": -9340038.0
+       "name": "中砂",
+       "twd": -234424026.0
       },
       {
-       "name": "世芯-KY",
-       "twd": -4047487.0
+       "name": "大立光",
+       "twd": -9340038.0
       }
      ],
      "new": [
@@ -1495,7 +1499,7 @@
       "大立光",
       "穩懋"
      ],
-     "cash_other_change_pp": -3.55
+     "cash_other_change_pp": -3.59
     },
     "00997A": {
      "start": {
@@ -1504,45 +1508,45 @@
       "stock_pct": 90.5369
      },
      "end": {
-      "date": "2026-12-07",
-      "cash_other_pct": 5.1781,
-      "stock_pct": 94.8219
+      "date": "2026-12-08",
+      "cash_other_pct": 5.3232,
+      "stock_pct": 94.6768
      },
-     "net_active_twd": 410322014.0,
+     "net_active_twd": 392167974.0,
      "top_buys": [
       {
        "name": "三星電機",
-       "twd": 223234597.0
+       "twd": 224103615.0
       },
       {
        "name": "希捷科技控股公開有限公司",
-       "twd": 141014003.0
+       "twd": 133938487.0
       },
       {
        "name": "防特網公司",
-       "twd": 105774677.0
+       "twd": 101388168.0
       },
       {
        "name": "Cloudflare公司",
-       "twd": 87677587.0
+       "twd": 88033090.0
       },
       {
        "name": "名幸電子股份有限公司",
-       "twd": 82599342.0
+       "twd": 82924601.0
       }
      ],
      "top_sells": [
       {
        "name": "微軟公司",
-       "twd": -243134579.0
+       "twd": -298323779.0
+      },
+      {
+       "name": "太空探索科技公司",
+       "twd": -106519336.0
       },
       {
        "name": "Veeva系統公司",
        "twd": -94796776.0
-      },
-      {
-       "name": "太空探索科技公司",
-       "twd": -70372984.0
       }
      ],
      "new": [
@@ -1553,13 +1557,13 @@
      "exit": [
       "Veeva系統公司"
      ],
-     "cash_other_change_pp": -4.29
+     "cash_other_change_pp": -4.14
     }
    },
    "summary": [
-    "00412A：主動淨賣 0.37 億，現金及其他 12.09%（+0.69 個百分點）；加碼最多：台積電、Advantest Corp、創意電子；減碼最多：精材、聯亞光電、南電；剔除：精材",
-    "00981A：主動淨買 192.63 億，現金及其他 5.36%（-3.55 個百分點）；加碼最多：台光電、景碩、日月光投控；減碼最多：緯穎、南電、穩懋；新增：光寶科、嘉澤、景碩；剔除：世芯-KY、南電、大立光、穩懋",
-    "00997A：主動淨買 4.10 億，現金及其他 5.18%（-4.29 個百分點）；加碼最多：三星電機、希捷科技控股公開有限公司、防特網公司；減碼最多：微軟公司、Veeva系統公司、太空探索科技公司；新增：Cloudflare公司、三星電機、名幸電子股份有限公司；剔除：Veeva系統公司"
+    "00412A：主動淨買 0.37 億，現金及其他 12.03%（+0.63 個百分點）；加碼最多：SiTime Corp、台積電、Advantest Corp；減碼最多：精材、聯亞光電、南電；剔除：精材",
+    "00981A：主動淨買 194.35 億，現金及其他 5.32%（-3.59 個百分點）；加碼最多：台光電、景碩、日月光投控；減碼最多：緯穎、南電、穩懋；新增：光寶科、嘉澤、景碩；剔除：世芯-KY、南電、大立光、穩懋",
+    "00997A：主動淨買 3.92 億，現金及其他 5.32%（-4.14 個百分點）；加碼最多：三星電機、希捷科技控股公開有限公司、防特網公司；減碼最多：微軟公司、太空探索科技公司、Veeva系統公司；新增：Cloudflare公司、三星電機、名幸電子股份有限公司；剔除：Veeva系統公司"
    ]
   },
   {
@@ -1576,7 +1580,7 @@
       "cash_other_pct": 12.49,
       "stock_pct": 87.51
      },
-     "net_active_twd": 444700862.0,
+     "net_active_twd": 447959784.0,
      "top_buys": [
       {
        "name": "台光電子",
@@ -1805,7 +1809,7 @@
     }
    },
    "summary": [
-    "00412A：主動淨買 4.45 億，現金及其他 12.49%（-3.85 個百分點）；加碼最多：台光電子、南亞、Intel Corp；減碼最多：Shengyi Technology Co Ltd、Taiyo Yuden Co Ltd、Lattice Semiconductor Corp；新增：Fujikura Ltd、Hoya Corp、Hua Hong Semiconductor Ltd、Intel Corp、Marvell Technology Inc；剔除：Credo Technology Group Holding Ltd、Disco Corp、Lattice Semiconductor Corp、MaxLinear Inc、Mitsui Mining & Smelting Co Ltd",
+    "00412A：主動淨買 4.48 億，現金及其他 12.49%（-3.85 個百分點）；加碼最多：台光電子、南亞、Intel Corp；減碼最多：Shengyi Technology Co Ltd、Taiyo Yuden Co Ltd、Lattice Semiconductor Corp；新增：Fujikura Ltd、Hoya Corp、Hua Hong Semiconductor Ltd、Intel Corp、Marvell Technology Inc；剔除：Credo Technology Group Holding Ltd、Disco Corp、Lattice Semiconductor Corp、MaxLinear Inc、Mitsui Mining & Smelting Co Ltd",
     "00981A：主動淨賣 189.66 億，現金及其他 12.09%（+6.45 個百分點）；加碼最多：台積電、日月光投控、貿聯-KY；減碼最多：南電、台光電、聯電；新增：中信金、中砂、台玻、智伸科、穩懋；剔除：勤誠、南茂、新日興、環球晶、美律",
     "00997A：主動淨買 0.56 億，現金及其他 10.28%（+0.90 個百分點）；加碼最多：ADVANCED MICRO DEVICES、艾伯維公司、晟碟公司（德拉瓦州）；減碼最多：魯門特姆控股公司、Dynatrace公司、Okta公司；新增：JFrog有限公司、SharkNinja公司、UNITY、艾伯維公司、芯源系統有限公司；剔除：Dynatrace公司、Okta公司、Snowflake公司、三星電機、台光電"
    ]
