@@ -7,9 +7,9 @@
     "metric": "stock_pct",
     "op": ">=",
     "limit": 70,
-    "value": 87.97,
+    "value": 88.38,
     "status": "符合",
-    "margin": 17.97,
+    "margin": 18.38,
     "note": null
    },
    {
@@ -18,9 +18,9 @@
     "metric": "max_weight",
     "op": "<=",
     "limit": 10,
-    "value": 9.24,
+    "value": 9.19,
     "status": "接近邊界",
-    "margin": 0.76,
+    "margin": 0.81,
     "note": null
    },
    {
@@ -30,9 +30,9 @@
     "op": ">=",
     "limit": 60,
     "approx": true,
-    "value": 75.48,
+    "value": 75.93,
     "status": "符合",
-    "margin": 15.48,
+    "margin": 15.93,
     "note": null
    }
   ],
@@ -138,9 +138,9 @@
     "metric": "stock_pct",
     "op": ">=",
     "limit": 70,
-    "value": 94.68,
+    "value": 94.18,
     "status": "符合",
-    "margin": 24.68,
+    "margin": 24.18,
     "note": null
    },
    {
@@ -149,9 +149,9 @@
     "metric": "max_weight",
     "op": "<=",
     "limit": 10,
-    "value": 16.48,
+    "value": 16.66,
     "status": "超過",
-    "margin": -6.48,
+    "margin": -6.66,
     "note": "單一個股上限通常以買進時點計算，股價上漲造成的被動超過不一定違規；主管機關 2025 年起對部分 ETF 放寬權值股上限。請以投信公告為準。"
    },
    {
@@ -279,9 +279,9 @@
     "metric": "stock_pct",
     "op": ">=",
     "limit": 70,
-    "value": 94.68,
+    "value": 94.57,
     "status": "符合",
-    "margin": 24.68,
+    "margin": 24.57,
     "note": null
    },
    {
@@ -290,9 +290,9 @@
     "metric": "max_weight",
     "op": "<=",
     "limit": 10,
-    "value": 5.53,
+    "value": 5.54,
     "status": "符合",
-    "margin": 4.47,
+    "margin": 4.46,
     "note": null
    },
    {
@@ -302,9 +302,9 @@
     "op": ">=",
     "limit": 60,
     "approx": true,
-    "value": 88.02,
+    "value": 88.01,
     "status": "符合",
-    "margin": 28.02,
+    "margin": 28.01,
     "note": null
    }
   ],
