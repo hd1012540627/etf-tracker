@@ -1,5 +1,5 @@
 {
- "n_obs": 33,
+ "n_obs": 34,
  "min_obs": 60,
  "status": "樣本不足",
  "observations": [
@@ -120,7 +120,8 @@
    "cash_other_pct": 8.1502,
    "active_net_twd": -690886140.0,
    "breadth": 83.7,
-   "fwd5": 0.075
+   "fwd5": 0.075,
+   "fwd20": -9.952
   },
   {
    "date": "2026-11-18",
@@ -217,7 +218,8 @@
    "date": "2026-12-08",
    "cash_other_pct": 5.486,
    "active_net_twd": 248807202.0,
-   "breadth": 93.7
+   "breadth": 93.7,
+   "fwd5": -7.376
   },
   {
    "date": "2026-12-09",
@@ -240,8 +242,14 @@
   {
    "date": "2026-12-14",
    "cash_other_pct": 6.8331,
-   "active_net_twd": -1460976004.0,
+   "active_net_twd": -1461065813.0,
    "breadth": -33.3
+  },
+  {
+   "date": "2026-12-15",
+   "cash_other_pct": 7.9149,
+   "active_net_twd": -2461640402.0,
+   "breadth": 74.5
   }
  ],
  "correlations": {}
