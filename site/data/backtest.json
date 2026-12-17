@@ -1,5 +1,5 @@
 {
- "n_obs": 35,
+ "n_obs": 36,
  "min_obs": 60,
  "status": "樣本不足",
  "observations": [
@@ -260,6 +260,12 @@
    "cash_other_pct": 6.9498,
    "active_net_twd": 11833868.0,
    "breadth": 76.9
+  },
+  {
+   "date": "2026-12-17",
+   "cash_other_pct": 6.4435,
+   "active_net_twd": 759864965.0,
+   "breadth": 16.7
   }
  ],
  "correlations": {}
