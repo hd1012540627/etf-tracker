@@ -143,5 +143,11 @@
  "US:NET": "NET",
  "JP:6787": "6787.T",
  "TW:2301": "2301.TW",
- "US:SHOP": "SHOP"
+ "US:SHOP": "SHOP",
+ "TW:2049": "2049.TW",
+ "TW:6285": "6285.TW",
+ "US:APP": "APP",
+ "US:JCI": "JCI",
+ "US:META": "META",
+ "US:PH": "PH"
 }
