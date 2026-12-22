@@ -10,19 +10,23 @@
       "stock_pct": 90.72
      },
      "end": {
-      "date": "2026-12-21",
-      "cash_other_pct": 9.28,
-      "stock_pct": 90.72
+      "date": "2026-12-22",
+      "cash_other_pct": 8.6,
+      "stock_pct": 91.4
      },
-     "net_active_twd": 196653910.0,
+     "net_active_twd": 234392109.0,
      "top_buys": [
       {
        "name": "Cisco Systems Inc",
-       "twd": 70504268.0
+       "twd": 70956340.0
       },
       {
        "name": "啟碁科技",
        "twd": 66757000.0
+      },
+      {
+       "name": "緯創",
+       "twd": 60828000.0
       },
       {
        "name": "世芯-KY",
@@ -31,13 +35,13 @@
       {
        "name": "台積電",
        "twd": 4041639.0
-      },
-      {
-       "name": "Advantest Corp",
-       "twd": 1925086.0
       }
      ],
      "top_sells": [
+      {
+       "name": "信驊科技",
+       "twd": -22920849.0
+      },
       {
        "name": "臻鼎-KY",
        "twd": -6719066.0
@@ -45,12 +49,13 @@
      ],
      "new": [
       "Cisco Systems Inc",
-      "啟碁科技"
+      "啟碁科技",
+      "緯創"
      ],
      "exit": [
       "臻鼎-KY"
      ],
-     "cash_other_change_pp": 0.0
+     "cash_other_change_pp": -0.68
     },
     "00981A": {
      "start": {
@@ -105,37 +110,41 @@
       "stock_pct": 94.8849
      },
      "end": {
-      "date": "2026-12-21",
-      "cash_other_pct": 5.1151,
-      "stock_pct": 94.8849
+      "date": "2026-12-22",
+      "cash_other_pct": 4.8692,
+      "stock_pct": 95.1308
      },
-     "net_active_twd": 160105276.0,
+     "net_active_twd": 186820100.0,
      "top_buys": [
       {
        "name": "Meta平台公司",
-       "twd": 379696751.0
-      },
-      {
-       "name": "帕蘭提爾科技公司",
-       "twd": 265267795.0
+       "twd": 524982719.0
       },
       {
        "name": "AppLovin公司",
-       "twd": 152150632.0
+       "twd": 331177026.0
+      },
+      {
+       "name": "帕蘭提爾科技公司",
+       "twd": 274660560.0
       },
       {
        "name": "芯源系統有限公司",
-       "twd": 139049764.0
+       "twd": 187650288.0
       },
       {
-       "name": "博通公司",
-       "twd": 122954858.0
+       "name": "微軟公司",
+       "twd": 174624043.0
       }
      ],
      "top_sells": [
       {
        "name": "美光科技公司",
-       "twd": -284201249.0
+       "twd": -279846967.0
+      },
+      {
+       "name": "希捷科技控股公開有限公司",
+       "twd": -206518104.0
       },
       {
        "name": "英特爾",
@@ -146,36 +155,35 @@
        "twd": -171713796.0
       },
       {
-       "name": "晟碟公司（德拉瓦州）",
-       "twd": -135890223.0
-      },
-      {
-       "name": "應用材料",
-       "twd": -133999226.0
+       "name": "ADVANCED MICRO DEVICES",
+       "twd": -170435890.0
       }
      ],
      "new": [
       "AppLovin公司",
       "Meta平台公司",
+      "Zeta Global Holdings Corp",
       "江森自控國際公司",
       "派克漢尼汾公司",
-      "芯源系統有限公司"
+      "芯源系統有限公司",
+      "高通公司"
      ],
      "exit": [
       "Howmet航太公司",
       "亞德諾公司",
       "安謀控股公開有限公司",
       "應用材料",
+      "數據狗公司",
       "艾伯維公司",
       "英特爾"
      ],
-     "cash_other_change_pp": 0.0
+     "cash_other_change_pp": -0.25
     }
    },
    "summary": [
-    "00412A：主動淨買 1.97 億，現金及其他 9.28%（+0.00 個百分點）；加碼最多：Cisco Systems Inc、啟碁科技、世芯-KY；減碼最多：臻鼎-KY；新增：Cisco Systems Inc、啟碁科技；剔除：臻鼎-KY",
+    "00412A：主動淨買 2.34 億，現金及其他 8.60%（-0.68 個百分點）；加碼最多：Cisco Systems Inc、啟碁科技、緯創；減碼最多：信驊科技、臻鼎-KY；新增：Cisco Systems Inc、啟碁科技、緯創；剔除：臻鼎-KY",
     "00981A：主動淨買 8.72 億，現金及其他 6.10%（+0.00 個百分點）；加碼最多：緯穎、長榮航、上銀；減碼最多：金居；新增：上銀",
-    "00997A：主動淨買 1.60 億，現金及其他 5.12%（+0.00 個百分點）；加碼最多：Meta平台公司、帕蘭提爾科技公司、AppLovin公司；減碼最多：美光科技公司、英特爾、艾伯維公司；新增：AppLovin公司、Meta平台公司、江森自控國際公司、派克漢尼汾公司、芯源系統有限公司；剔除：Howmet航太公司、亞德諾公司、安謀控股公開有限公司、應用材料、艾伯維公司"
+    "00997A：主動淨買 1.87 億，現金及其他 4.87%（-0.25 個百分點）；加碼最多：Meta平台公司、AppLovin公司、帕蘭提爾科技公司；減碼最多：美光科技公司、希捷科技控股公開有限公司、英特爾；新增：AppLovin公司、Meta平台公司、Zeta Global Holdings Corp、江森自控國際公司、派克漢尼汾公司；剔除：Howmet航太公司、亞德諾公司、安謀控股公開有限公司、應用材料、數據狗公司"
    ]
   },
   {
@@ -1776,11 +1784,11 @@
       "stock_pct": 88.6
      },
      "end": {
-      "date": "2026-12-21",
-      "cash_other_pct": 9.28,
-      "stock_pct": 90.72
+      "date": "2026-12-22",
+      "cash_other_pct": 8.6,
+      "stock_pct": 91.4
      },
-     "net_active_twd": 225047734.0,
+     "net_active_twd": 262785933.0,
      "top_buys": [
       {
        "name": "健策",
@@ -1792,15 +1800,15 @@
       },
       {
        "name": "Cisco Systems Inc",
-       "twd": 70504268.0
+       "twd": 70956340.0
       },
       {
        "name": "啟碁科技",
        "twd": 66757000.0
       },
       {
-       "name": "Lumentum Holdings Inc",
-       "twd": 37215932.0
+       "name": "緯創",
+       "twd": 60828000.0
       }
      ],
      "top_sells": [
@@ -1830,6 +1838,7 @@
       "世芯-KY",
       "啟碁科技",
       "穩懋",
+      "緯創",
       "華通"
      ],
      "exit": [
@@ -1841,7 +1850,7 @@
       "聯亞光電",
       "臻鼎-KY"
      ],
-     "cash_other_change_pp": -2.12
+     "cash_other_change_pp": -2.8
     },
     "00981A": {
      "start": {
@@ -1920,45 +1929,45 @@
       "stock_pct": 90.5369
      },
      "end": {
-      "date": "2026-12-21",
-      "cash_other_pct": 5.1151,
-      "stock_pct": 94.8849
+      "date": "2026-12-22",
+      "cash_other_pct": 4.8692,
+      "stock_pct": 95.1308
      },
-     "net_active_twd": 369978924.0,
+     "net_active_twd": 396693748.0,
      "top_buys": [
       {
        "name": "Meta平台公司",
-       "twd": 379696751.0
+       "twd": 524982719.0
       },
       {
-       "name": "帕蘭提爾科技公司",
-       "twd": 306524332.0
-      },
-      {
-       "name": "三星電機",
-       "twd": 226256943.0
+       "name": "AppLovin公司",
+       "twd": 331177026.0
       },
       {
        "name": "Palo Alto Networks Inc",
-       "twd": 200974532.0
+       "twd": 316804540.0
       },
       {
-       "name": "Cloudflare公司",
-       "twd": 161995603.0
+       "name": "帕蘭提爾科技公司",
+       "twd": 315917097.0
+      },
+      {
+       "name": "三星電機",
+       "twd": 228802520.0
       }
      ],
      "top_sells": [
       {
        "name": "美光科技公司",
-       "twd": -288472068.0
+       "twd": -284117786.0
       },
       {
        "name": "艾伯維公司",
        "twd": -251671812.0
       },
       {
-       "name": "微軟公司",
-       "twd": -237121177.0
+       "name": "ADVANCED MICRO DEVICES",
+       "twd": -201878595.0
       },
       {
        "name": "應用材料",
@@ -1974,11 +1983,13 @@
       "Cloudflare公司",
       "Meta平台公司",
       "SHOPIFY INC - CLASS A",
+      "Zeta Global Holdings Corp",
       "三星電機",
       "名幸電子股份有限公司",
       "江森自控國際公司",
       "派克漢尼汾公司",
-      "芯源系統有限公司"
+      "芯源系統有限公司",
+      "高通公司"
      ],
      "exit": [
       "Howmet航太公司",
@@ -1987,17 +1998,18 @@
       "名幸電子股份有限公司",
       "安謀控股公開有限公司",
       "應用材料",
+      "數據狗公司",
       "洛克希德馬丁",
       "艾伯維公司",
       "英特爾"
      ],
-     "cash_other_change_pp": -4.35
+     "cash_other_change_pp": -4.59
     }
    },
    "summary": [
-    "00412A：主動淨買 2.25 億，現金及其他 9.28%（-2.12 個百分點）；加碼最多：健策、世芯-KY、Cisco Systems Inc；減碼最多：富世達、精材、臻鼎-KY；新增：Cisco Systems Inc、世芯-KY、啟碁科技、穩懋、華通；剔除：Fujikura Ltd、嘉基、富世達、景碩科技、精材",
+    "00412A：主動淨買 2.63 億，現金及其他 8.60%（-2.80 個百分點）；加碼最多：健策、世芯-KY、Cisco Systems Inc；減碼最多：富世達、精材、臻鼎-KY；新增：Cisco Systems Inc、世芯-KY、啟碁科技、穩懋、緯創；剔除：Fujikura Ltd、嘉基、富世達、景碩科技、精材",
     "00981A：主動淨買 158.96 億，現金及其他 6.10%（-2.81 個百分點）；加碼最多：台光電、日月光投控、台積電；減碼最多：聯發科、南電、緯創；新增：上銀、光寶科、嘉澤、景碩；剔除：世芯-KY、南電、大立光、穩懋",
-    "00997A：主動淨買 3.70 億，現金及其他 5.12%（-4.35 個百分點）；加碼最多：Meta平台公司、帕蘭提爾科技公司、三星電機；減碼最多：美光科技公司、艾伯維公司、微軟公司；新增：AppLovin公司、Cloudflare公司、Meta平台公司、SHOPIFY INC - CLASS A、三星電機；剔除：Howmet航太公司、Veeva系統公司、亞德諾公司、名幸電子股份有限公司、安謀控股公開有限公司"
+    "00997A：主動淨買 3.97 億，現金及其他 4.87%（-4.59 個百分點）；加碼最多：Meta平台公司、AppLovin公司、Palo Alto Networks Inc；減碼最多：美光科技公司、艾伯維公司、ADVANCED MICRO DEVICES；新增：AppLovin公司、Cloudflare公司、Meta平台公司、SHOPIFY INC - CLASS A、Zeta Global Holdings Corp；剔除：Howmet航太公司、Veeva系統公司、亞德諾公司、名幸電子股份有限公司、安謀控股公開有限公司"
    ]
   },
   {

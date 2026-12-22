@@ -149,5 +149,7 @@
  "US:APP": "APP",
  "US:JCI": "JCI",
  "US:META": "META",
- "US:PH": "PH"
+ "US:PH": "PH",
+ "US:QCOM": "QCOM",
+ "US:ZETA": "ZETA"
 }
