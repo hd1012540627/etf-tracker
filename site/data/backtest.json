@@ -168,7 +168,8 @@
    "cash_other_pct": 18.8183,
    "active_net_twd": 7041903529.0,
    "breadth": 15.4,
-   "fwd5": 8.002
+   "fwd5": 8.002,
+   "fwd20": -2.42
   },
   {
    "date": "2026-11-26",
@@ -265,7 +266,8 @@
    "date": "2026-12-16",
    "cash_other_pct": 6.9498,
    "active_net_twd": 11833868.0,
-   "breadth": 76.9
+   "breadth": 76.9,
+   "fwd5": 1.098
   },
   {
    "date": "2026-12-17",
@@ -288,7 +290,7 @@
   {
    "date": "2026-12-22",
    "cash_other_pct": 7.4901,
-   "active_net_twd": -3117476710.0,
+   "active_net_twd": -3093308851.0,
    "breadth": 50.9
   }
  ],
