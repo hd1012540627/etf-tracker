@@ -138,9 +138,9 @@
     "metric": "stock_pct",
     "op": ">=",
     "limit": 70,
-    "value": 92.28,
+    "value": 92.47,
     "status": "符合",
-    "margin": 22.28,
+    "margin": 22.47,
     "note": null
    },
    {
@@ -149,9 +149,9 @@
     "metric": "max_weight",
     "op": "<=",
     "limit": 10,
-    "value": 18.2,
+    "value": 18.24,
     "status": "超過",
-    "margin": -8.2,
+    "margin": -8.24,
     "note": "單一個股上限通常以買進時點計算，股價上漲造成的被動超過不一定違規；主管機關 2025 年起對部分 ETF 放寬權值股上限。請以投信公告為準。"
    },
    {
