@@ -1,6 +1,96 @@
 {
  "week": [
   {
+   "period": "2026-W53",
+   "etfs": {
+    "00412A": {
+     "start": {
+      "date": "2026-12-28",
+      "cash_other_pct": 13.18,
+      "stock_pct": 86.82
+     },
+     "end": {
+      "date": "2026-12-28",
+      "cash_other_pct": 13.18,
+      "stock_pct": 86.82
+     },
+     "net_active_twd": -55116593.0,
+     "top_buys": [
+      {
+       "name": "Anthropic PBC",
+       "twd": 31651527.0
+      },
+      {
+       "name": "Lattice Semiconductor Corp",
+       "twd": 31239696.0
+      },
+      {
+       "name": "啟碁科技",
+       "twd": 26200000.0
+      },
+      {
+       "name": "Space Exploration Technologies Corp",
+       "twd": 24604804.0
+      }
+     ],
+     "top_sells": [
+      {
+       "name": "Corning Inc",
+       "twd": -64316620.0
+      },
+      {
+       "name": "南電",
+       "twd": -43193000.0
+      },
+      {
+       "name": "大立光電",
+       "twd": -32480000.0
+      },
+      {
+       "name": "萬潤科技",
+       "twd": -16146000.0
+      },
+      {
+       "name": "矽力*-KY",
+       "twd": -6468000.0
+      }
+     ],
+     "new": [
+      "Anthropic PBC",
+      "Lattice Semiconductor Corp",
+      "Space Exploration Technologies Corp"
+     ],
+     "exit": [
+      "Corning Inc",
+      "南電"
+     ],
+     "cash_other_change_pp": 0.0
+    },
+    "00997A": {
+     "start": {
+      "date": "2026-12-28",
+      "cash_other_pct": 6.6888,
+      "stock_pct": 93.3112
+     },
+     "end": {
+      "date": "2026-12-28",
+      "cash_other_pct": 6.6888,
+      "stock_pct": 93.3112
+     },
+     "net_active_twd": 0.0,
+     "top_buys": [],
+     "top_sells": [],
+     "new": [],
+     "exit": [],
+     "cash_other_change_pp": 0.0
+    }
+   },
+   "summary": [
+    "00412A：主動淨賣 0.55 億，現金及其他 13.18%（+0.00 個百分點）；加碼最多：Anthropic PBC、Lattice Semiconductor Corp、啟碁科技；減碼最多：Corning Inc、南電、大立光電；新增：Anthropic PBC、Lattice Semiconductor Corp、Space Exploration Technologies Corp；剔除：Corning Inc、南電",
+    "00997A：主動淨買 0.00 億，現金及其他 6.69%（+0.00 個百分點）"
+   ]
+  },
+  {
    "period": "2026-W52",
    "etfs": {
     "00412A": {
@@ -14,7 +104,7 @@
       "cash_other_pct": 12.5,
       "stock_pct": 87.5
      },
-     "net_active_twd": 25319930.0,
+     "net_active_twd": 25319168.0,
      "top_buys": [
       {
        "name": "世芯-KY",
@@ -1784,32 +1874,6 @@
     "00981A：主動淨賣 22.30 億，現金及其他 4.94%（+1.03 個百分點）；加碼最多：日月光投控、富世達、信驊；減碼最多：台光電、欣興、健策",
     "00997A：主動淨賣 0.07 億，現金及其他 7.75%（+0.06 個百分點）；加碼最多：查爾斯河實驗室國際公司、那提拉公司、Crowdstrike控股公司；減碼最多：防特網公司、美光科技公司"
    ]
-  },
-  {
-   "period": "2026-W42",
-   "etfs": {
-    "00412A": {
-     "start": {
-      "date": "2026-10-15",
-      "cash_other_pct": 9.43,
-      "stock_pct": 90.57
-     },
-     "end": {
-      "date": "2026-10-15",
-      "cash_other_pct": 9.43,
-      "stock_pct": 90.57
-     },
-     "net_active_twd": 0.0,
-     "top_buys": [],
-     "top_sells": [],
-     "new": [],
-     "exit": [],
-     "cash_other_change_pp": 0.0
-    }
-   },
-   "summary": [
-    "00412A：主動淨買 0.00 億，現金及其他 9.43%（+0.00 個百分點）"
-   ]
   }
  ],
  "month": [
@@ -1823,11 +1887,11 @@
       "stock_pct": 88.6
      },
      "end": {
-      "date": "2026-12-25",
-      "cash_other_pct": 12.5,
-      "stock_pct": 87.5
+      "date": "2026-12-28",
+      "cash_other_pct": 13.18,
+      "stock_pct": 86.82
      },
-     "net_active_twd": 53713754.0,
+     "net_active_twd": -1403601.0,
      "top_buys": [
       {
        "name": "世芯-KY",
@@ -1838,12 +1902,12 @@
        "twd": 109054225.0
       },
       {
-       "name": "Cisco Systems Inc",
-       "twd": 71185254.0
+       "name": "啟碁科技",
+       "twd": 93171439.0
       },
       {
-       "name": "啟碁科技",
-       "twd": 66971439.0
+       "name": "Cisco Systems Inc",
+       "twd": 71185254.0
       },
       {
        "name": "力旺",
@@ -1873,7 +1937,10 @@
       }
      ],
      "new": [
+      "Anthropic PBC",
       "Cisco Systems Inc",
+      "Lattice Semiconductor Corp",
+      "Space Exploration Technologies Corp",
       "世芯-KY",
       "啟碁科技",
       "穩懋",
@@ -1881,8 +1948,10 @@
       "華通"
      ],
      "exit": [
+      "Corning Inc",
       "Fujikura Ltd",
       "南亞",
+      "南電",
       "台光電子",
       "台燿",
       "嘉基",
@@ -1892,7 +1961,7 @@
       "聯亞光電",
       "臻鼎-KY"
      ],
-     "cash_other_change_pp": 1.1
+     "cash_other_change_pp": 1.78
     },
     "00981A": {
      "start": {
@@ -1978,9 +2047,9 @@
       "stock_pct": 90.5369
      },
      "end": {
-      "date": "2026-12-25",
-      "cash_other_pct": 6.7308,
-      "stock_pct": 93.2692
+      "date": "2026-12-28",
+      "cash_other_pct": 6.6888,
+      "stock_pct": 93.3112
      },
      "net_active_twd": 249704340.0,
      "top_buys": [
@@ -2052,13 +2121,13 @@
       "艾伯維公司",
       "英特爾"
      ],
-     "cash_other_change_pp": -2.73
+     "cash_other_change_pp": -2.77
     }
    },
    "summary": [
-    "00412A：主動淨買 0.54 億，現金及其他 12.50%（+1.10 個百分點）；加碼最多：世芯-KY、健策、Cisco Systems Inc；減碼最多：台光電子、南亞、富世達；新增：Cisco Systems Inc、世芯-KY、啟碁科技、穩懋、緯創；剔除：Fujikura Ltd、南亞、台光電子、台燿、嘉基",
+    "00412A：主動淨賣 0.01 億，現金及其他 13.18%（+1.78 個百分點）；加碼最多：世芯-KY、健策、啟碁科技；減碼最多：台光電子、南亞、富世達；新增：Anthropic PBC、Cisco Systems Inc、Lattice Semiconductor Corp、Space Exploration Technologies Corp、世芯-KY；剔除：Corning Inc、Fujikura Ltd、南亞、南電、台光電子",
     "00981A：主動淨買 127.63 億，現金及其他 7.72%（-1.19 個百分點）；加碼最多：台光電、日月光投控、台積電；減碼最多：聯發科、南電、緯創；新增：上銀、光寶科、全新、嘉澤、景碩；剔除：世芯-KY、南亞科、南電、大立光、景碩",
-    "00997A：主動淨買 2.50 億，現金及其他 6.73%（-2.73 個百分點）；加碼最多：Meta平台公司、AppLovin公司、Palo Alto Networks Inc；減碼最多：美光科技公司、ADVANCED MICRO DEVICES、艾伯維公司；新增：AppLovin公司、Cloudflare公司、Meta平台公司、SHOPIFY INC - CLASS A、Zeta Global Holdings Corp；剔除：Howmet航太公司、Veeva系統公司、亞德諾公司、名幸電子股份有限公司、安謀控股公開有限公司"
+    "00997A：主動淨買 2.50 億，現金及其他 6.69%（-2.77 個百分點）；加碼最多：Meta平台公司、AppLovin公司、Palo Alto Networks Inc；減碼最多：美光科技公司、ADVANCED MICRO DEVICES、艾伯維公司；新增：AppLovin公司、Cloudflare公司、Meta平台公司、SHOPIFY INC - CLASS A、Zeta Global Holdings Corp；剔除：Howmet航太公司、Veeva系統公司、亞德諾公司、名幸電子股份有限公司、安謀控股公開有限公司"
    ]
   },
   {
