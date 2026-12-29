@@ -3,7 +3,7 @@
  "name": "主動安聯亞洲半導體",
  "issuer": "安聯投信",
  "source_url": "https://etf.allianzgi.com.tw/etf-info/E0004?tab=4",
- "fetched_at": "2026-12-29T15:53:24+08:00",
+ "fetched_at": "2026-12-29T19:48:52+08:00",
  "position_date": "2026-12-29",
  "pcf_date": "2026-12-30",
  "nav_date": "2026-12-28",
@@ -505,11 +505,23 @@
  "assets": {
   "stock_twd": 5519348213.0,
   "stock_pct_reported": 87.99,
-  "rp_twd": 330000000.0,
+  "rp_twd": 650000000.0,
   "rp_items": [
+   {
+    "name": "國巨",
+    "amount_twd": 210000000.0
+   },
+   {
+    "name": "兆豐證券",
+    "amount_twd": 10000000.0
+   },
    {
     "name": "兆豐證券",
     "amount_twd": 210000000.0
+   },
+   {
+    "name": "兆豐證券",
+    "amount_twd": 100000000.0
    },
    {
     "name": "P09鴻海4B",
@@ -540,5 +552,5 @@
   "cash_is_residual": true
  },
  "notes": [],
- "digest": "819ed062f2ec"
+ "digest": "b6aa7d3ef81b"
 }

@@ -3821,5 +3821,47 @@
    "櫃買開放資料：0 檔，資料日 未標示"
   ],
   "end": "2026-12-29T15:54:15+08:00"
+ },
+ {
+  "start": "2026-12-29T19:48:52+08:00",
+  "mode": "full",
+  "browser": false,
+  "trigger": "schedule",
+  "fetch": [
+   {
+    "etf": "00412A",
+    "time": "2026-12-29T19:48:52+08:00",
+    "mode": "requests",
+    "result": "updated",
+    "position_date": "2026-12-29",
+    "n_holdings": 49,
+    "ok": true
+   },
+   {
+    "etf": "00981A",
+    "time": "2026-12-29T19:48:53+08:00",
+    "mode": "requests",
+    "result": "new",
+    "position_date": "2026-12-29",
+    "n_holdings": 50,
+    "ok": true
+   },
+   {
+    "etf": "00997A",
+    "time": "2026-12-29T19:48:55+08:00",
+    "mode": "requests",
+    "result": "same",
+    "position_date": "2026-12-29",
+    "n_holdings": 41,
+    "ok": true
+   }
+  ],
+  "price_errors": [],
+  "price_diag": [
+   "TPEx 開放資料：ConnectionError",
+   "證交所開放資料：1406 檔，資料日 2026-12-28",
+   "櫃買開放資料：0 檔，資料日 未標示"
+  ],
+  "end": "2026-12-29T19:51:58+08:00"
  }
 ]
