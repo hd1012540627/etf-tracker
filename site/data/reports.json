@@ -10,34 +10,38 @@
       "stock_pct": 86.82
      },
      "end": {
-      "date": "2026-12-30",
-      "cash_other_pct": 10.71,
-      "stock_pct": 89.29
+      "date": "2027-01-01",
+      "cash_other_pct": 10.73,
+      "stock_pct": 89.27
      },
-     "net_active_twd": 89882510.0,
+     "net_active_twd": 85817355.0,
      "top_buys": [
       {
        "name": "Space Exploration Technologies Corp",
-       "twd": 130742825.0
+       "twd": 129188331.0
       },
       {
        "name": "健策",
        "twd": 88845000.0
       },
       {
+       "name": "Cisco Systems Inc",
+       "twd": 61411709.0
+      },
+      {
+       "name": "Broadcom Inc",
+       "twd": 50746208.0
+      },
+      {
        "name": "Anthropic PBC",
        "twd": 31018302.0
-      },
-      {
-       "name": "Lattice Semiconductor Corp",
-       "twd": 30298735.0
-      },
-      {
-       "name": "力旺",
-       "twd": 27895000.0
       }
      ],
      "top_sells": [
+      {
+       "name": "NVIDIA Corp",
+       "twd": -66761764.0
+      },
       {
        "name": "Corning Inc",
        "twd": -64316620.0
@@ -47,30 +51,29 @@
        "twd": -52025475.0
       },
       {
+       "name": "SiTime Corp",
+       "twd": -49106591.0
+      },
+      {
        "name": "南電",
        "twd": -43193000.0
-      },
-      {
-       "name": "大立光電",
-       "twd": -32480000.0
-      },
-      {
-       "name": "致茂",
-       "twd": -30158000.0
       }
      ],
      "new": [
       "Anthropic PBC",
       "Lattice Semiconductor Corp",
+      "Meta Platforms Inc",
       "Space Exploration Technologies Corp"
      ],
      "exit": [
       "Corning Inc",
+      "NVIDIA Corp",
       "Semtech Corp",
+      "SiTime Corp",
       "南電",
       "致茂"
      ],
-     "cash_other_change_pp": -2.47
+     "cash_other_change_pp": -2.45
     },
     "00981A": {
      "start": {
@@ -127,9 +130,9 @@
       "stock_pct": 93.3112
      },
      "end": {
-      "date": "2026-12-30",
-      "cash_other_pct": 6.7806,
-      "stock_pct": 93.2194
+      "date": "2027-01-01",
+      "cash_other_pct": 6.7651,
+      "stock_pct": 93.2349
      },
      "net_active_twd": -6514981.0,
      "top_buys": [
@@ -170,13 +173,13 @@
      ],
      "new": [],
      "exit": [],
-     "cash_other_change_pp": 0.09
+     "cash_other_change_pp": 0.08
     }
    },
    "summary": [
-    "00412A：主動淨買 0.90 億，現金及其他 10.71%（-2.47 個百分點）；加碼最多：Space Exploration Technologies Corp、健策、Anthropic PBC；減碼最多：Corning Inc、Semtech Corp、南電；新增：Anthropic PBC、Lattice Semiconductor Corp、Space Exploration Technologies Corp；剔除：Corning Inc、Semtech Corp、南電、致茂",
+    "00412A：主動淨買 0.86 億，現金及其他 10.73%（-2.45 個百分點）；加碼最多：Space Exploration Technologies Corp、健策、Cisco Systems Inc；減碼最多：NVIDIA Corp、Corning Inc、Semtech Corp；新增：Anthropic PBC、Lattice Semiconductor Corp、Meta Platforms Inc、Space Exploration Technologies Corp；剔除：Corning Inc、NVIDIA Corp、Semtech Corp、SiTime Corp、南電",
     "00981A：主動淨買 5.86 億，現金及其他 7.23%（-0.30 個百分點）；加碼最多：光寶科、緯穎、旺矽；減碼最多：上銀、智易",
-    "00997A：主動淨賣 0.07 億，現金及其他 6.78%（+0.09 個百分點）；加碼最多：帕蘭提爾科技公司、Meta平台公司、Palo Alto Networks Inc；減碼最多：WESTERN DIGITAL CORP、希捷科技控股公開有限公司、科林研發股份有限公司"
+    "00997A：主動淨賣 0.07 億，現金及其他 6.77%（+0.08 個百分點）；加碼最多：帕蘭提爾科技公司、Meta平台公司、Palo Alto Networks Inc；減碼最多：WESTERN DIGITAL CORP、希捷科技控股公開有限公司、科林研發股份有限公司"
    ]
   },
   {
@@ -1967,6 +1970,82 @@
  ],
  "month": [
   {
+   "period": "2027-01",
+   "etfs": {
+    "00412A": {
+     "start": {
+      "date": "2027-01-01",
+      "cash_other_pct": 10.73,
+      "stock_pct": 89.27
+     },
+     "end": {
+      "date": "2027-01-01",
+      "cash_other_pct": 10.73,
+      "stock_pct": 89.27
+     },
+     "net_active_twd": -2510661.0,
+     "top_buys": [
+      {
+       "name": "Broadcom Inc",
+       "twd": 50746208.0
+      },
+      {
+       "name": "Cisco Systems Inc",
+       "twd": 42227081.0
+      },
+      {
+       "name": "Meta Platforms Inc",
+       "twd": 30299405.0
+      }
+     ],
+     "top_sells": [
+      {
+       "name": "NVIDIA Corp",
+       "twd": -66761764.0
+      },
+      {
+       "name": "SiTime Corp",
+       "twd": -49106591.0
+      },
+      {
+       "name": "信驊科技",
+       "twd": -9915000.0
+      }
+     ],
+     "new": [
+      "Meta Platforms Inc"
+     ],
+     "exit": [
+      "NVIDIA Corp",
+      "SiTime Corp"
+     ],
+     "cash_other_change_pp": 0.0
+    },
+    "00997A": {
+     "start": {
+      "date": "2027-01-01",
+      "cash_other_pct": 6.7651,
+      "stock_pct": 93.2349
+     },
+     "end": {
+      "date": "2027-01-01",
+      "cash_other_pct": 6.7651,
+      "stock_pct": 93.2349
+     },
+     "net_active_twd": 0.0,
+     "top_buys": [],
+     "top_sells": [],
+     "new": [],
+     "exit": [],
+     "cash_other_change_pp": 0.0
+    }
+   },
+   "summary": [
+    "00412A：主動淨賣 0.03 億，現金及其他 10.73%（+0.00 個百分點）；加碼最多：Broadcom Inc、Cisco Systems Inc、Meta Platforms Inc；減碼最多：NVIDIA Corp、SiTime Corp、信驊科技；新增：Meta Platforms Inc；剔除：NVIDIA Corp、SiTime Corp",
+    "00997A：主動淨買 0.00 億，現金及其他 6.77%（+0.00 個百分點）"
+   ]
+  },
+  {
    "period": "2026-12",
    "etfs": {
     "00412A": {
@@ -1980,7 +2059,7 @@
       "cash_other_pct": 10.71,
       "stock_pct": 89.29
      },
-     "net_active_twd": 143595502.0,
+     "net_active_twd": 142041008.0,
      "top_buys": [
       {
        "name": "健策",
@@ -1992,7 +2071,7 @@
       },
       {
        "name": "Space Exploration Technologies Corp",
-       "twd": 130742825.0
+       "twd": 129188331.0
       },
       {
        "name": "啟碁科技",
@@ -2216,7 +2295,7 @@
     }
    },
    "summary": [
-    "00412A：主動淨買 1.44 億，現金及其他 10.71%（-0.69 個百分點）；加碼最多：健策、世芯-KY、Space Exploration Technologies Corp；減碼最多：台光電子、南亞、富世達；新增：Anthropic PBC、Cisco Systems Inc、Lattice Semiconductor Corp、Space Exploration Technologies Corp、世芯-KY；剔除：Corning Inc、Fujikura Ltd、Semtech Corp、南亞、南電",
+    "00412A：主動淨買 1.42 億，現金及其他 10.71%（-0.69 個百分點）；加碼最多：健策、世芯-KY、Space Exploration Technologies Corp；減碼最多：台光電子、南亞、富世達；新增：Anthropic PBC、Cisco Systems Inc、Lattice Semiconductor Corp、Space Exploration Technologies Corp、世芯-KY；剔除：Corning Inc、Fujikura Ltd、Semtech Corp、南亞、南電",
     "00981A：主動淨買 133.50 億，現金及其他 7.23%（-1.68 個百分點）；加碼最多：台光電、日月光投控、台積電；減碼最多：聯發科、南電、緯創；新增：上銀、光寶科、全新、嘉澤、景碩；剔除：世芯-KY、南亞科、南電、大立光、景碩",
     "00997A：主動淨買 2.43 億，現金及其他 6.78%（-2.68 個百分點）；加碼最多：Meta平台公司、帕蘭提爾科技公司、AppLovin公司；減碼最多：美光科技公司、ADVANCED MICRO DEVICES、艾伯維公司；新增：AppLovin公司、Cloudflare公司、Meta平台公司、SHOPIFY INC - CLASS A、Zeta Global Holdings Corp；剔除：Howmet航太公司、Veeva系統公司、亞德諾公司、名幸電子股份有限公司、安謀控股公開有限公司"
    ]
