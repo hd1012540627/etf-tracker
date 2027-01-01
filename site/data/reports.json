@@ -14,7 +14,7 @@
       "cash_other_pct": 10.73,
       "stock_pct": 89.27
      },
-     "net_active_twd": 86026223.0,
+     "net_active_twd": 84134865.0,
      "top_buys": [
       {
        "name": "Space Exploration Technologies Corp",
@@ -26,11 +26,11 @@
       },
       {
        "name": "Cisco Systems Inc",
-       "twd": 61483257.0
+       "twd": 60546762.0
       },
       {
        "name": "Broadcom Inc",
-       "twd": 50832190.0
+       "twd": 49959589.0
       },
       {
        "name": "Anthropic PBC",
@@ -177,7 +177,7 @@
     }
    },
    "summary": [
-    "00412A：主動淨買 0.86 億，現金及其他 10.73%（-2.45 個百分點）；加碼最多：Space Exploration Technologies Corp、健策、Cisco Systems Inc；減碼最多：NVIDIA Corp、Corning Inc、Semtech Corp；新增：Anthropic PBC、Lattice Semiconductor Corp、Meta Platforms Inc、Space Exploration Technologies Corp；剔除：Corning Inc、NVIDIA Corp、Semtech Corp、SiTime Corp、南電",
+    "00412A：主動淨買 0.84 億，現金及其他 10.73%（-2.45 個百分點）；加碼最多：Space Exploration Technologies Corp、健策、Cisco Systems Inc；減碼最多：NVIDIA Corp、Corning Inc、Semtech Corp；新增：Anthropic PBC、Lattice Semiconductor Corp、Meta Platforms Inc、Space Exploration Technologies Corp；剔除：Corning Inc、NVIDIA Corp、Semtech Corp、SiTime Corp、南電",
     "00981A：主動淨買 19.35 億，現金及其他 6.65%（-0.88 個百分點）；加碼最多：光寶科、台積電、緯穎；減碼最多：上銀、智易",
     "00997A：主動淨賣 0.07 億，現金及其他 6.77%（+0.08 個百分點）；加碼最多：帕蘭提爾科技公司、Meta平台公司、Palo Alto Networks Inc；減碼最多：WESTERN DIGITAL CORP、希捷科技控股公開有限公司、科林研發股份有限公司"
    ]
@@ -1983,19 +1983,19 @@
       "cash_other_pct": 10.73,
       "stock_pct": 89.27
      },
-     "net_active_twd": -2301793.0,
+     "net_active_twd": -4193151.0,
      "top_buys": [
       {
        "name": "Broadcom Inc",
-       "twd": 50832190.0
+       "twd": 49959589.0
       },
       {
        "name": "Cisco Systems Inc",
-       "twd": 42298629.0
+       "twd": 41362134.0
       },
       {
        "name": "Meta Platforms Inc",
-       "twd": 30350743.0
+       "twd": 30268481.0
       }
      ],
      "top_sells": [
@@ -2041,7 +2041,7 @@
     }
    },
    "summary": [
-    "00412A：主動淨賣 0.02 億，現金及其他 10.73%（+0.00 個百分點）；加碼最多：Broadcom Inc、Cisco Systems Inc、Meta Platforms Inc；減碼最多：NVIDIA Corp、SiTime Corp、信驊科技；新增：Meta Platforms Inc；剔除：NVIDIA Corp、SiTime Corp",
+    "00412A：主動淨賣 0.04 億，現金及其他 10.73%（+0.00 個百分點）；加碼最多：Broadcom Inc、Cisco Systems Inc、Meta Platforms Inc；減碼最多：NVIDIA Corp、SiTime Corp、信驊科技；新增：Meta Platforms Inc；剔除：NVIDIA Corp、SiTime Corp",
     "00997A：主動淨買 0.00 億，現金及其他 6.77%（+0.00 個百分點）"
    ]
   },
