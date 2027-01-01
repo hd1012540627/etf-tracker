@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T15:52:24+08:00",
+ "generated_at": "2027-01-01T19:57:51+08:00",
  "last_trading_day": "2026-12-31",
  "price_errors": [],
  "price_diag": [
@@ -11,8 +11,8 @@
    "name": "主動安聯亞洲半導體",
    "issuer": "安聯投信",
    "source": "https://etf.allianzgi.com.tw/etf-info/E0004?tab=4",
-   "last_attempt": "2027-01-01T15:51:50+08:00",
-   "last_success": "2027-01-01T15:51:50+08:00",
+   "last_attempt": "2027-01-01T19:57:18+08:00",
+   "last_success": "2027-01-01T19:57:18+08:00",
    "last_error": null,
    "fetch_mode": "requests",
    "position_date": "2027-01-01",
@@ -41,8 +41,8 @@
    "name": "主動統一台股增長",
    "issuer": "統一投信",
    "source": "https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=49YTW",
-   "last_attempt": "2027-01-01T15:51:51+08:00",
-   "last_success": "2027-01-01T15:51:51+08:00",
+   "last_attempt": "2027-01-01T19:57:19+08:00",
+   "last_success": "2027-01-01T19:57:19+08:00",
    "last_error": null,
    "fetch_mode": "requests",
    "position_date": "2026-12-31",
@@ -74,8 +74,8 @@
    "name": "主動群益美國增長",
    "issuer": "群益投信",
    "source": "https://www.capitalfund.com.tw/etf/product/detail/502/portfolio",
-   "last_attempt": "2027-01-01T15:51:54+08:00",
-   "last_success": "2027-01-01T15:51:54+08:00",
+   "last_attempt": "2027-01-01T19:57:21+08:00",
+   "last_success": "2027-01-01T19:57:21+08:00",
    "last_error": null,
    "fetch_mode": "requests",
    "position_date": "2027-01-01",
@@ -106,6 +106,16 @@
   }
  },
  "runs": [
+  {
+   "start": "2027-01-01T19:57:18+08:00",
+   "end": "2027-01-01T19:57:50+08:00",
+   "mode": "full",
+   "trigger": "schedule",
+   "browser": false,
+   "ok": 3,
+   "fail": [],
+   "price_errors": 0
+  },
   {
    "start": "2027-01-01T15:51:50+08:00",
    "end": "2027-01-01T15:52:24+08:00",
@@ -215,16 +225,6 @@
    "ok": 3,
    "fail": [],
    "price_errors": 1
-  },
-  {
-   "start": "2026-12-24T19:03:01+08:00",
-   "end": "2026-12-24T19:04:28+08:00",
-   "mode": "full",
-   "trigger": "schedule",
-   "browser": false,
-   "ok": 3,
-   "fail": [],
-   "price_errors": 0
   }
  ]
 }
